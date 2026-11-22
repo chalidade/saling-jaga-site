@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /j/
 
-Sitemap: https://saling-jaga.com/sitemap.xml
+Sitemap: https://covatom.com/sitemap.xml
