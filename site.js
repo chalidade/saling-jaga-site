@@ -10,7 +10,7 @@
     document.head.appendChild(gc);
   }
   // Cloudflare Web Analytics, also cookie-free. Empty = off.
-  var CF_BEACON = '68749164654948e0a03ffa4222f56f35';
+  var CF_BEACON = '8e4210d8ad1e4eaf98f8de325fdf02c2';
   if (CF_BEACON && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
     var cf = document.createElement('script');
     cf.defer = true;
