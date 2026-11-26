@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /j/
+Disallow: /k/
 
 Sitemap: https://covatom.com/sitemap.xml
