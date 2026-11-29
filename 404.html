@@ -43,17 +43,18 @@
   </div>
 </header>
 <main id="main"><div class="nf"><img src="/brand/mark.png" alt="" width="96" height="96">
-<div lang="id">
+<div lang="id" data-title="Halaman tidak ditemukan · Covatom">
     <h1>Halamannya tidak ada.</h1>
     <p>Mungkin sudah pindah. Coba mulai dari sini:</p>
     <div class="actions"><a class="btn btn-primary" href="/">Halaman depan</a><a class="btn btn-ghost" href="/pasang/">Cara pasang</a><a class="btn btn-ghost" href="/fitur/">Produk</a></div>
   </div>
-<div lang="en">
+<div lang="en" data-title="Page not found · Covatom">
     <h2>That page does not exist.</h2>
     <p>It may have moved. Try starting here:</p>
     <div class="actions"><a class="btn btn-primary" href="/en/">Home</a><a class="btn btn-ghost" href="/en/install/">How to install</a><a class="btn btn-ghost" href="/en/features/">Product</a></div>
   </div>
 </div></main>
+<script>(function(){var l=/^\/en(\/|$)/.test(location.pathname)?'en':'id';document.querySelectorAll('.nf>[lang]').forEach(function(b){if(b.lang===l){document.title=b.dataset.title;}else{b.remove();}});document.documentElement.lang=l;})();</script>
 <footer class="sj-foot">
   <div class="sj-foot-in">
     <div class="sj-foot-grid">

@@ -298,6 +298,7 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
 .nf p { color: var(--sj-body); margin: 14px 0 28px; }
 .nf .actions { justify-content: center; }
 .nf [lang="en"] { margin-top: 56px; }
+.nf img + [lang="en"] { margin-top: 0; }
 
 /* 3D device models (devices.js draws into .dev3d; the image shows until then, or when WebGL is off) */
 .dev3d { position: relative; aspect-ratio: 1 / 1; background: radial-gradient(120% 90% at 50% 0%, #fff 0%, #eeeff2 70%, #e3e5eb 100%); overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; }
