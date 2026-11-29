@@ -359,15 +359,10 @@ export const mailbox = async x509 => (await sha256(concat(utf8("covatom mailbox 
 export const mailboxTag = async box => hex(await sha256(concat(utf8("covatom nostr tag v1"), box)));
 
 /** A message for someone far, sealed and wrapped, ready to be the content of a Nostr event. */
-export async function sendNet(identity, myName, toX509, text, now, sealedSender = false) {
-  const from = netName(myName);
+export async function sendNet(identity, myName, toX509, text, now) {
   const box = await mailbox(toX509);
-  if (sealedSender) {
-    const s = await seal2(identity, toX509, box, from, text, now);
-    return { mailbox: box, message: await encodeNet2(box, s.onceKey, s.sealed) };
-  }
-  const sealed = await seal(identity, toX509, from, hex(box), text, now);
-  return { mailbox: box, message: await encodeNet(from, box, compress(identity.publicKey), sealed) };
+  const s = await seal2(identity, toX509, box, netName(myName), text, now);
+  return { mailbox: box, message: await encodeNet2(box, s.onceKey, s.sealed) };
 }
 
 /**
@@ -403,7 +398,7 @@ export async function openNet(identity, bytes, pinnedFor, now = Date.now()) {
   }
   // Older than the week relays are asked for: not late mail, an old message someone posted again.
   if (now - t.sentAt > MAX_AGE_MS) return null;
-  // sealedSender: their app opens sealed-sender mail, so answers to them can go that way.
+  // sealedSender is informational only: every answer goes out as NET2 whatever the sender used.
   return { id: m.id, from, publicKey: key, text: t.text, sentAt: t.sentAt, known: !!pinned,
     sealedSender: !!m.sealedSender || !!t.net2 };
 }

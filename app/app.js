@@ -128,11 +128,9 @@ async function addContact(found, username) {
 
 async function send(peer, text) {
   const c = state.contacts.get(peer);
-  // Hidden sender once their app is known to open it; until then the older form, which they all open.
-  const sealedSender = c.v2 === c.key;
-  for (const part of C.splitText(text.trim(), sealedSender ? C.TEXT2_BYTES : C.TEXT_BYTES)) {
+  for (const part of C.splitText(text.trim(), C.TEXT2_BYTES)) {
     const now = Date.now();
-    const net = await C.sendNet(state.me, state.name, keyOf(c), part, now, sealedSender);
+    const net = await C.sendNet(state.me, state.name, keyOf(c), part, now);
     const m = { peer, mine: true, text: part, at: now, state: "queued", net: C.b64(net.message), box: C.hex(net.mailbox) };
     m.n = await db.saveMessage(m);
     thread(peer).push(m);
@@ -182,12 +180,6 @@ async function receive(e) {
     const c = { name: got.from, key: C.b64(got.publicKey), verified: false, added: Date.now(), wroteFirst: true };
     state.contacts.set(c.name, c);
     await db.saveContact(c);
-  }
-  const from = state.contacts.get(got.from);
-  if (got.sealedSender && from && from.v2 !== from.key) {
-    // Kept with the key it was learned for, so a new key under that name starts over.
-    from.v2 = from.key;
-    await db.saveContact(from);
   }
   const open = state.view === "chat" && state.peer === got.from && !document.hidden;
   const m = { peer: got.from, mine: false, text: got.text, at: Math.min(got.sentAt, Date.now()), read: open };

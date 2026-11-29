@@ -1,6 +1,6 @@
 // Keeps the app's own files, so it opens without a connection once installed. Messages still need
 // the internet. Bump VERSION whenever a file below changes.
-const VERSION = "covatom-web-1";
+const VERSION = "covatom-web-2";
 const FILES = ["./", "index.html", "app.css", "app.js", "core.js", "store.js", "relay.js", "manifest.webmanifest",
   "icon-192.png", "icon-512.png", "fonts/PlusJakartaSans-Regular.ttf", "fonts/PlusJakartaSans-SemiBold.ttf",
   "fonts/PlusJakartaSans-Bold.ttf", "fonts/PlusJakartaSans-ExtraBold.ttf"];
