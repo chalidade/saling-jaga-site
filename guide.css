@@ -285,6 +285,8 @@ h2 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.04; max-width: 760px; }
 .howto-wide video { aspect-ratio: 16 / 9; border-radius: 18px; }
 @media (max-width: 860px) { .howto-wide { max-width: none; } }
 .lede-sm { color: var(--muted); font-size: 17px; margin: 0 0 20px; }
+.store-badge { display: inline-flex; border-radius: 9px; }
+.store-badge img { display: block; height: 48px; width: auto; }
 .steps a { color: var(--leaf); }
 
 /* ---------- Disclosure (install gallery, permissions, FAQ) ---------- */
