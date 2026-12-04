@@ -30,7 +30,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--sj-nav) + 16px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--night); color: var(--cream);
   font-family: var(--sans); font-size: 17px; line-height: 1.6;
@@ -83,6 +83,7 @@ h2 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.04; max-width: 760px; }
 .serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.01em; }
 .lede { color: var(--muted); font-size: 18px; max-width: 580px; margin: 18px 0 0; }
 .sec { padding: 128px 0 0; }
+main > .sec:first-child { padding-top: calc(var(--sj-nav) + 60px); }
 @media (max-width: 760px) { .sec { padding-top: 96px; } }
 .sec-head { margin-bottom: 48px; }
 
@@ -498,7 +499,7 @@ main { padding-top: 8px; }
 /* The night page header and the squarer shapes shared with site.css (see the note at its top). */
 :root { --radius: 16px; --radius-sm: 11px; --leaf: #13388a; }
 main { padding-top: 0; }
-.page-hero { max-width: none; margin: 0 0 24px; padding: 88px max(24px, calc(50% - 536px)) 80px; background: #090f21; position: relative; isolation: isolate; overflow: hidden; }
+.page-hero { max-width: none; margin: 0 0 24px; padding: calc(var(--sj-nav) + 72px) max(24px, calc(50% - 536px)) 80px; background: #090f21; position: relative; isolation: isolate; overflow: hidden; }
 .page-hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background:
@@ -512,7 +513,12 @@ main { padding-top: 0; }
 .page-hero .eyebrow { color: #7dadff; }
 .page-hero .lede { color: rgba(255, 255, 255, .72); max-width: 680px; }
 .btn { border-radius: 13px; }
-.tabs { border-radius: 14px; }
+/* The tab bar sticks right under the floating header as a solid strip, so steps scroll under it instead of showing through. */
+.tabs { top: var(--sj-nav); width: auto; border-radius: 14px; background: #fff; box-shadow: 0 12px 24px -14px rgba(9, 15, 33, .35); }
+.panel { scroll-margin-top: calc(var(--sj-nav) + 82px); }
+.steps li { grid-template-columns: 44px minmax(0, 1fr); }
+.steps li > span { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 520px) { .steps li { grid-template-columns: 36px minmax(0, 1fr); gap: 12px; padding: 18px 16px; } .steps li::before { height: 36px; border-radius: 11px; } }
 .tabs a { border-radius: 10px; }
 .status-line { border-radius: 8px; }
-@media (max-width: 960px) { .page-hero { padding-top: 52px; padding-bottom: 48px; margin-bottom: 0; } }
+@media (max-width: 960px) { .page-hero { padding-top: calc(var(--sj-nav) + 40px); padding-bottom: 48px; margin-bottom: 0; } }
