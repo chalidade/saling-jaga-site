@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Covatom blog</title>
+  <link>https://covatom.com/id/blog/</link>
+  <atom:link href="https://covatom.com/id/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Tetap terhubung saat sinyal hilang.</description>
+  <language>id</language>
+  <item>
+    <title>Cara tetap berkomunikasi saat sinyal hilang setelah bencana</title>
+    <link>https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Tower seluler justru tumbang saat paling dibutuhkan. Apa yang masih bisa dipakai tanpa sinyal, apa yang dilakukan di jam pertama, dan persiapan sepuluh menit yang menentukan.</description>
+    <enclosure url="https://covatom.com/blog-img/no-signal-disaster.jpg" type="image/jpeg" length="0"/>
+  </item>
+</channel>
+</rss>

@@ -171,10 +171,26 @@
   <url>
     <loc>https://covatom.com/blog/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/id/blog/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/"/>
   </url>
   <url>
     <loc>https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/"/>
   </url>
   <url>
     <loc>https://covatom.com/privacy.html</loc>
