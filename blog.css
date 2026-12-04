@@ -1,0 +1,62 @@
+/* Covatom blog: the index (/blog/) and each post. Loaded after site.css. */
+.post-hero h1 { max-width: 860px; }
+.post-hero .eyebrow a { color: inherit; text-decoration: none; }
+.post-hero .eyebrow a:hover { text-decoration: underline; }
+.post-sec { padding: 72px 0 96px; }
+
+/* the article */
+.post { max-width: 720px; margin: 0 auto; color: var(--sj-body); font-size: 18px; line-height: 1.75; }
+.post > p, .post > ul, .post > ol, .post > blockquote, .post > table, .post > figure { margin: 0 0 22px; }
+.post h2 { color: var(--sj-ink); font-size: clamp(25px, 2.6vw, 31px); margin: 48px 0 16px; }
+.post h3 { color: var(--sj-ink); font-size: 21px; margin: 32px 0 10px; letter-spacing: -.02em; }
+.post ul, .post ol { padding-left: 1.3em; }
+.post li { margin-bottom: 8px; }
+.post li::marker { color: var(--sj-leaf); font-weight: 700; }
+.post strong { color: var(--sj-ink); }
+.post a { color: var(--sj-green); font-weight: 600; text-underline-offset: 3px; }
+.post blockquote { border-left: 3px solid var(--sj-leaf); padding: 4px 0 4px 20px; color: var(--sj-ink); font-style: italic; }
+.post .note { background: var(--sj-soft); border: 1px solid var(--sj-line); border-radius: 16px; padding: 18px 22px; font-size: 16.5px; }
+.post table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.5; display: block; overflow-x: auto; }
+.post th, .post td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--sj-line); vertical-align: top; }
+.post th { color: var(--sj-ink); background: var(--sj-soft); }
+
+/* the install box inside a post */
+.post-cta { border-radius: 24px; padding: 36px 34px; margin: 44px 0; --rx: 92%; --ry: 0%; overflow: hidden; }
+.post-cta h2 { color: #fff; margin: 10px 0 12px; font-size: clamp(24px, 2.6vw, 30px); }
+.post-cta p { color: var(--fg2); font-size: 16.5px; line-height: 1.6; margin-bottom: 22px; }
+.post-cta .eyebrow { margin: 0; color: var(--accent); }
+.post-cta a { font-weight: 700; }
+.post-cta .btn-primary { color: var(--btn-fg); }
+.post-cta .btn-ghost { color: #fff; }
+
+.post-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 40px 0 0; }
+.post-tags li { background: var(--sj-mint); color: var(--sj-green); border-radius: 999px; padding: 4px 12px; font-size: 13.5px; font-weight: 600; margin: 0; }
+.post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+.post-nav a { display: block; border: 1px solid var(--sj-line); border-radius: 16px; padding: 16px 18px; text-decoration: none; color: var(--sj-ink); font-weight: 700; font-size: 16px; line-height: 1.4; }
+.post-nav a:hover { border-color: var(--sj-ink); }
+.post-nav a span { display: block; color: var(--sj-muted); font: 700 12px var(--sj-mono); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+.post-nav .next { text-align: right; }
+.post-more { margin-top: 56px; }
+.post-more h2 { margin-top: 0; }
+.post-more .post-list { grid-template-columns: 1fr; }
+
+/* the list of posts */
+.post-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.post-card { display: flex; flex-direction: column; gap: 10px; border: 1px solid var(--sj-line); border-radius: 20px; padding: 26px; text-decoration: none; color: var(--sj-ink); background: #fff; transition: border-color .15s, transform .15s; }
+.post-card:hover { border-color: var(--sj-ink); transform: translateY(-2px); }
+.post-card time { color: var(--sj-muted); font: 700 12px var(--sj-mono); text-transform: uppercase; letter-spacing: .06em; }
+.post-card h3 { font-size: 21px; line-height: 1.25; }
+.post-card p { color: var(--sj-body); font-size: 15.5px; line-height: 1.6; flex: 1; }
+.post-card .more { display: inline-flex; align-items: center; gap: 6px; color: var(--sj-green); font-weight: 700; font-size: 14.5px; }
+.post-card .more svg { width: 16px; height: 16px; }
+.post-feed { margin-top: 32px; font-size: 15px; }
+.post-feed a { color: var(--sj-green); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .post { font-size: 17px; }
+  .post-sec { padding: 48px 0 72px; }
+  .post-cta { padding: 28px 22px; border-radius: 20px; }
+  .post-nav { grid-template-columns: 1fr; }
+  .post-nav .next { text-align: left; }
+  .post-list { grid-template-columns: 1fr; }
+}
