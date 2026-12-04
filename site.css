@@ -540,3 +540,7 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
 @media (max-width: 620px) {
   .vlist.cols3 { columns: 1; }
 }
+/* the link from a device card to its build guide (the Proton card) */
+.dguide { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 14.5px; font-weight: 700; color: var(--accent); text-decoration: none; }
+.dguide svg { width: 16px; height: 16px; }
+.dguide:hover { text-decoration: underline; text-underline-offset: 3px; }

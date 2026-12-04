@@ -19,8 +19,8 @@ import { BRAND } from './brand.js';
 const PI = Math.PI;
 const hex = (s) => new THREE.Color(s).getHex();
 const C = BRAND.colors;
-const GREEN = hex(C.green), LEAF = hex(C.leaf), SOS = hex(C.sos), SHELL = hex(C.shell), GRAPHITE = hex(C.graphite);
-const STEEL = 0xc6ccc8, GLASS = 0x060908, RUBBER = 0x1a1f1f, WARM = 0xfff1cf;
+const BAND = hex(C.band), LEAF = hex(C.leaf), SOS = hex(C.sos), SHELL = hex(C.shell), GRAPHITE = hex(C.graphite);
+const STEEL = 0xc6c8cc, GLASS = 0x060709, RUBBER = 0x1a1f1f, WARM = 0xfff1cf;
 
 const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({
   color, roughness: o.rough ?? 0.5, metalness: o.metal ?? 0, clearcoat: o.coat ?? 0, clearcoatRoughness: o.coatRough ?? 0.25,
@@ -30,12 +30,12 @@ const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({
 // (any [data-finish-pick] button) switches all of them at once.
 const FINISH = {
   kabut: {
-    dark: false, ink: C.green, mute: 'rgba(20,30,24,.52)', soft: 0xdfe3de, hole: 0x0c2416, key: 0x40484b, keyAlt: 0xcdd3cf, fabric: 0xcfcdc2, edge: GREEN, loop: GREEN, red: C.sos, print: 'rgba(20,30,24,.74)',
-    shell: () => mat(SHELL, { rough: 0.6, coat: 0.4, coatRough: 0.32 }), band: () => mat(GREEN, { rough: 0.78 }), strap: () => mat(GREEN, { rough: 0.85 }),
-    metal: () => mat(0xd2d6d3, { metal: 1, rough: 0.36 }), panel: () => mat(SHELL, { rough: 0.48, coat: 0.55, coatRough: 0.22 }),
+    dark: false, ink: C.graphite, mute: 'rgba(20,23,30,.52)', soft: 0xdee0e3, hole: 0x0c1424, key: 0x40484b, keyAlt: 0xcdcfd3, fabric: 0xcfcdc2, edge: BAND, loop: BAND, red: C.sos, print: 'rgba(20,23,30,.74)',
+    shell: () => mat(SHELL, { rough: 0.6, coat: 0.4, coatRough: 0.32 }), band: () => mat(BAND, { rough: 0.78 }), strap: () => mat(BAND, { rough: 0.85 }),
+    metal: () => mat(0xd2d3d6, { metal: 1, rough: 0.36 }), panel: () => mat(SHELL, { rough: 0.48, coat: 0.55, coatRough: 0.22 }),
   },
   arang: {
-    dark: true, ink: '#dfe7e2', mute: 'rgba(235,240,237,.58)', soft: 0x3a4245, hole: 0x050606, key: 0xe3e7e3, keyAlt: 0x40484b, fabric: 0x1e2224, edge: LEAF, loop: new THREE.Color(GREEN).lerp(new THREE.Color(LEAF), 0.28).getHex(), red: '#ff7a70', print: 'rgba(235,240,237,.8)',
+    dark: true, ink: '#dfe2e7', mute: 'rgba(235,237,240,.58)', soft: 0x3a4245, hole: 0x050606, key: 0xe3e4e7, keyAlt: 0x40484b, fabric: 0x1e2224, edge: LEAF, loop: new THREE.Color(BAND).lerp(new THREE.Color(LEAF), 0.28).getHex(), red: '#ff7a70', print: 'rgba(235,237,240,.8)',
     shell: () => mat(GRAPHITE, { rough: 0.62, coat: 0.3, coatRough: 0.4 }), band: () => mat(LEAF, { rough: 0.7 }), strap: () => mat(0x1b2021, { rough: 0.85 }),
     metal: () => mat(0x596064, { metal: 1, rough: 0.4 }), panel: () => mat(0x16191b, { rough: 0.48, coat: 0.55, coatRough: 0.22 }),
   },
@@ -174,7 +174,7 @@ function legend(text, ink, h = 0.07) {
   return face(w, h, canvasTex(Math.round(128 * w / h), 128, (g, cw) => { g.fillStyle = ink; g.font = mono(92, 700); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, cw / 2, 68); }));
 }
 // A field of punched holes for a speaker, w × h in model units.
-function grille(w, h, pitch = 0.075, round = false, ink = 'rgba(16,26,21,.62)') {
+function grille(w, h, pitch = 0.075, round = false, ink = 'rgba(16,19,26,.62)') {
   const k = 256 / pitch * 0.25, cw = Math.round(w * k), ch = Math.round(h * k), cols = Math.round(w / pitch), rows = Math.round(h / pitch);
   return face(w, h, canvasTex(cw, ch, (g) => {
     g.fillStyle = ink;
@@ -245,7 +245,7 @@ function stubby(len = 0.6, r = 0.085, accent = LEAF) {
 function whip(len, r = 0.045) {
   const g = new THREE.Group();
   g.add(mesh(cyl(r * 1.7, 0.2), steel(), 0, 0.1, 0));
-  g.add(mesh(cyl(r, len), mat(0xeef0ec, { rough: 0.4, coat: 0.5 }), 0, 0.2 + len / 2, 0));
+  g.add(mesh(cyl(r, len), mat(0xecedf0, { rough: 0.4, coat: 0.5 }), 0, 0.2 + len / 2, 0));
   g.add(mesh(new THREE.SphereGeometry(r * 1.05, 16, 12), mat(0x23292a, { rough: 0.6 }), 0, 0.2 + len, 0));
   return g;
 }
@@ -266,7 +266,7 @@ function solarPanel(w, h, cols, rows) {
   p.position.z = 0.019; g.add(p); return g;
 }
 
-// The sRide unit on its cradle, nose toward -x and the dial at the back. Used on the helmet and on its own.
+// The Isotope unit on its cradle, nose toward -x and the dial at the back. Used on the helmet and on its own.
 function rideUnit(f) {
   const u = new THREE.Group(), W = 2.0, H = 0.96, D = 0.44, z = D / 2, zf = z + 0.009;
   // the cradle stuck to the shell, and the clamp that hooks under the helmet's edge
@@ -279,7 +279,7 @@ function rideUnit(f) {
   u.add(mesh(slab(W - 0.1, H - 0.1, 0.03, rr.map((q) => q - 0.05), 0.01), f.panel(), 0, 0, z - 0.008));
   const dx = 0.54, lx = -0.42;
   u.add(mesh(zLathe([[0.31, 0], [0.32, 0.012], [0.31, 0.024], [0, 0.024]], 72), mat(0x101314, { rough: 0.6 }), dx, 0, z));
-  u.add(mesh(new THREE.CylinderGeometry(0.28, 0.295, 0.14, 44).rotateX(PI / 2), new THREE.MeshPhysicalMaterial({ color: f.dark ? 0x70787c : 0xd2d6d3, metalness: 1, roughness: 0.34, flatShading: true }), dx, 0, z + 0.09));
+  u.add(mesh(new THREE.CylinderGeometry(0.28, 0.295, 0.14, 44).rotateX(PI / 2), new THREE.MeshPhysicalMaterial({ color: f.dark ? 0x70787c : 0xd2d3d6, metalness: 1, roughness: 0.34, flatShading: true }), dx, 0, z + 0.09));
   u.add(mesh(zLathe([[0, 0], [0.235, 0], [0.235, 0.012], [0.21, 0.02], [0, 0.02]], 72), glass(), dx, 0, z + 0.16));
   const dr = mesh(new THREE.TorusGeometry(0.155, 0.014, 8, 60), mat(LEAF, { glow: 1.5, rough: 0.3 }), dx, 0, z + 0.181); dr.scale.z = 0.4; u.add(dr);
   u.add(mesh(slab(0.7, 0.1, 0.02, 0.05, 0.006), glass(), lx, 0.05, z + 0.003));
@@ -293,7 +293,7 @@ function rideUnit(f) {
 
 // ---- the devices ---------------------------------------------------------------------------------
 const BUILD = {
-  // sPower: a slim 10,000 mAh power bank (the shape of an Anker Nano or a Xiaomi 10000) with the radio
+  // Nucleus: a slim 10,000 mAh power bank (the shape of an Anker Nano or a Xiaomi 10000) with the radio
   // of a Heltec MeshPocket inside: LoRa, Bluetooth and Wi-Fi, a torch, a siren and one SOS key.
   spower(f) {
     const g = new THREE.Group(), W = 1.74, H = 2.96, D = 0.5, z = D / 2;
@@ -302,10 +302,10 @@ const BUILD = {
     // status window: battery in big digits, mesh links beside it
     g.add(mesh(slab(1.18, 0.36, 0.03, 0.18, 0.012), glass(), 0, 1.02, z));
     const st = face(1.08, 0.27, canvasTex(640, 160, (c) => {
-      c.fillStyle = '#f2f6f3'; c.font = mono(112, 700); c.textBaseline = 'middle'; c.fillText('82', 14, 86);
-      c.font = mono(56, 700); c.fillStyle = '#9fb0a7'; c.fillText('%', 158, 96);
+      c.fillStyle = '#f2f3f6'; c.font = mono(112, 700); c.textBaseline = 'middle'; c.fillText('82', 14, 86);
+      c.font = mono(56, 700); c.fillStyle = '#9fa5b0'; c.fillText('%', 158, 96);
       c.fillStyle = C.leaf; [0, 1, 2, 3].forEach((i) => { c.globalAlpha = i < 3 ? 1 : 0.28; c.beginPath(); c.roundRect(360 + i * 40, 104 - i * 20, 24, 24 + i * 20, 6); c.fill(); });
-      c.globalAlpha = 1; c.fillStyle = '#f2f6f3'; c.font = mono(64, 700); c.fillText('12', 536, 90);
+      c.globalAlpha = 1; c.fillStyle = '#f2f3f6'; c.font = mono(64, 700); c.fillText('12', 536, 90);
     })); st.position.set(0, 1.02, z + 0.017); g.add(st);
     const k = sosKey(0.175, { halo: true }); k.position.set(0, 0.34, z - 0.004); g.add(k);
     const gr = grille(0.98, 0.56, 0.07, false, f.dark ? 'rgba(0,0,0,.6)' : undefined); gr.position.set(0, -0.56, z + 0.002); g.add(gr);
@@ -319,19 +319,19 @@ const BUILD = {
     [-0.3, 0.3].forEach((x) => { const p = usbC(0.27); p.rotation.x = PI / 2; p.position.set(x, -H / 2 + 0.004, 0); g.add(p); });
     // left edge: the built-in USB-C cable, which is also the carry loop (as on an Anker Nano)
     const loop = new THREE.CatmullRomCurve3([[0.03, 1.02], [-0.14, 1.0], [-0.27, 0.84], [-0.3, 0.6], [-0.27, 0.36], [-0.14, 0.2], [0.03, 0.18]].map(([x, y]) => new THREE.Vector3(-W / 2 + x, y, 0)));
-    g.add(mesh(new THREE.TubeGeometry(loop, 60, 0.04, 14), mat(GREEN, { rough: 0.9 })));
+    g.add(mesh(new THREE.TubeGeometry(loop, 60, 0.04, 14), mat(BAND, { rough: 0.9 })));
     [1.02, 0.18].forEach((y) => { const c = mesh(cyl(0.062, 0.14, 24), mat(f.soft, { rough: 0.55 }), -W / 2 - 0.03, y, 0); c.rotation.z = PI / 2; g.add(c); });
     // back: the wireless-charging ring and the rating plate
     const ring = mesh(new THREE.TorusGeometry(0.52, 0.014, 8, 80), mat(f.soft, { rough: 0.6 }), 0, 0.42, -z); ring.scale.z = 0.4; g.add(ring);
     const plate = face(1.1, 0.5, canvasTex(660, 300, (c) => {
       c.fillStyle = f.mute; c.textAlign = 'center';
-      c.font = font(40, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.spower, 330, 60);
+      c.font = font(40, 700); c.fillText(BRAND.devices.spower, 330, 60);
       c.font = mono(26, 500); ['10.000 mAh · 37 Wh · USB-C 20 W', 'LoRa 920–923 MHz · Bluetooth LE · Wi-Fi', 'Model konsep · bukan untuk dijual'].forEach((t, i) => c.fillText(t, 330, 126 + i * 46));
     })); plate.rotation.y = PI; plate.position.set(0, -0.86, -z - 0.003); g.add(plate);
     g.scale.setScalar(0.86); g.position.set(0.07, -0.34, 0); return g;
   },
 
-  // sTag: a key fob the shape of a Galaxy SmartTag2 or a Tile, with the ring hole moulded into the body.
+  // Ion: a key fob the shape of a Galaxy SmartTag2 or a Tile, with the ring hole moulded into the body.
   stag(f) {
     const g = new THREE.Group(), W = 1.46, H = 2.0, D = 0.4, z = D / 2, hy = 0.62;
     const eye = () => hole(0, hy, 0.38, 0.38, 0.19);
@@ -345,13 +345,13 @@ const BUILD = {
     const ring = mesh(new THREE.TorusGeometry(0.4, 0.024, 14, 80), steel(), 0, hy + 0.36, 0); ring.rotation.y = PI / 2.25; g.add(ring);
     const ring2 = mesh(new THREE.TorusGeometry(0.4, 0.024, 14, 80), steel(), 0.03, hy + 0.36, 0.012); ring2.rotation.y = PI / 2.25; g.add(ring2);
     const back = face(0.9, 0.34, canvasTex(540, 200, (c) => {
-      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.stag, 270, 56);
+      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.devices.stag, 270, 56);
       c.font = mono(26, 500); c.fillText('Bluetooth LE · CR2032', 270, 108); c.fillText('ID 3F2A', 270, 152);
     })); back.rotation.y = PI; back.position.set(0, -0.3, -z - 0.003); g.add(back);
     g.scale.setScalar(1.16); g.position.y = -0.56; return g;
   },
 
-  // sBand: the same beacon as a wristband, the shape of a Xiaomi Smart Band without the screen.
+  // Orbit: the same beacon as a wristband, the shape of a Xiaomi Smart Band without the screen.
   sband(f) {
     const g = new THREE.Group(), ry = 1.0, top = ry + 0.02;
     const taper = (t) => 0.5 + 0.12 * Math.max(0, Math.sin(t)) ** 2;
@@ -368,13 +368,13 @@ const BUILD = {
     g.rotation.x = 0.52; g.scale.setScalar(1.1); g.position.y = -0.7; return g;
   },
 
-  // sWatch: a round outdoor watch the shape of a Garmin Instinct, with the SOS key where the Apple
+  // Electron: a round outdoor watch the shape of a Garmin Instinct, with the SOS key where the Apple
   // Watch Ultra keeps its action button. The screen is the app's compass to the person in trouble.
   swatch(f) {
-    const g = new THREE.Group(), ry = 1.0, y0 = ry + 0.06, body = mat(f.dark ? 0x23282a : 0xe4e6e1, { rough: 0.62 }), tick = f.dark ? '223,230,226' : '38,46,42';
+    const g = new THREE.Group(), ry = 1.0, y0 = ry + 0.06, body = mat(f.dark ? 0x23282a : 0xe1e3e6, { rough: 0.62 }), tick = f.dark ? '223,225,230' : '38,41,46';
     g.add(mesh(band(1.2, ry, (t) => 0.6 + 0.1 * Math.max(0, Math.sin(t)) ** 3, 0.095), f.strap()));
     g.add(mesh(lathe([[0, -0.15], [0.6, -0.15], [0.7, -0.11], [0.76, -0.02], [0.76, 0.09], [0.73, 0.14], [0.56, 0.14], [0.56, 0.12], [0, 0.12]], 96), body, 0, y0, 0));
-    g.add(mesh(lathe([[0.57, 0.12], [0.74, 0.12], [0.74, 0.17], [0.71, 0.2], [0.6, 0.2], [0.575, 0.165], [0.57, 0.12]], 96), mat(f.dark ? 0x4a5356 : 0xc4c9c6, { metal: 0.85, rough: 0.42 }), 0, y0, 0)); // bezel
+    g.add(mesh(lathe([[0.57, 0.12], [0.74, 0.12], [0.74, 0.17], [0.71, 0.2], [0.6, 0.2], [0.575, 0.165], [0.57, 0.12]], 96), mat(f.dark ? 0x4a5356 : 0xc4c6c9, { metal: 0.85, rough: 0.42 }), 0, y0, 0)); // bezel
     [-1, 1].forEach((s) => g.add(mesh(deck(0.6, 0.34, 0.2, 0.08, 0.05), body, 0, y0 - 0.05, s * 0.76))); // lugs
     const ticks = canvasTex(1024, 1024, (c) => {
       c.translate(512, 512); c.fillStyle = `rgb(${tick})`; c.font = font(62, 800); c.textAlign = 'center'; c.textBaseline = 'middle';
@@ -385,13 +385,13 @@ const BUILD = {
     { const uv = bz.geometry.attributes.uv, p = bz.geometry.attributes.position; for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.5 + p.getX(i) / 1.45, 0.5 + p.getY(i) / 1.45); }
     bz.rotation.x = -PI / 2; bz.position.y = y0 + 0.202; g.add(bz);
     const scr = canvasTex(640, 640, (c) => {
-      c.beginPath(); c.arc(320, 320, 320, 0, 7); c.clip(); c.fillStyle = '#050b08'; c.fillRect(0, 0, 640, 640);
-      c.strokeStyle = 'rgba(127,224,164,.2)'; c.lineWidth = 3; [120, 190, 260].forEach((r) => { c.beginPath(); c.arc(320, 330, r, 0, 7); c.stroke(); });
+      c.beginPath(); c.arc(320, 320, 320, 0, 7); c.clip(); c.fillStyle = '#05070b'; c.fillRect(0, 0, 640, 640);
+      c.strokeStyle = 'rgba(127,159,224,.2)'; c.lineWidth = 3; [120, 190, 260].forEach((r) => { c.beginPath(); c.arc(320, 330, r, 0, 7); c.stroke(); });
       c.save(); c.translate(320, 330); c.rotate(-0.62); c.fillStyle = C.sos;
       c.beginPath(); c.moveTo(0, -196); c.lineTo(56, -50); c.lineTo(0, -82); c.lineTo(-56, -50); c.closePath(); c.fill(); c.restore();
-      c.fillStyle = '#7fe0a4'; c.beginPath(); c.arc(320, 330, 15, 0, 7); c.fill();
+      c.fillStyle = '#7f9fe0'; c.beginPath(); c.arc(320, 330, 15, 0, 7); c.fill();
       c.textAlign = 'center'; c.fillStyle = '#ff8a83'; c.font = font(36); c.fillText('SOS · SARI', 320, 108);
-      c.fillStyle = '#fff'; c.font = font(104); c.fillText('259 m', 320, 520); c.fillStyle = '#9fb0a7'; c.font = font(32, 600); c.fillText('barat laut', 320, 566);
+      c.fillStyle = '#fff'; c.font = font(104); c.fillText('259 m', 320, 520); c.fillStyle = '#9fa5b0'; c.font = font(32, 600); c.fillText('barat laut', 320, 566);
     });
     const d = disc(0.565, scr); d.rotation.x = -PI / 2; d.position.y = y0 + 0.168; g.add(d);
     const gl = mesh(new THREE.CircleGeometry(0.572, 72), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.1, roughness: 0.02, clearcoat: 1 }), 0, y0 + 0.172, 0); gl.rotation.x = -PI / 2; g.add(gl);
@@ -402,7 +402,7 @@ const BUILD = {
     g.rotation.x = 0.66; g.scale.setScalar(1.1); g.position.y = -0.74; return g;
   },
 
-  // sNode: a solar repeater the shape of a RAK WisMesh Repeater Mini: the lid is the solar panel.
+  // Lattice: a solar repeater the shape of a RAK WisMesh Repeater Mini: the lid is the solar panel.
   snode(f) {
     const g = new THREE.Group(), box = new THREE.Group(), W = 1.5, H = 2.05, D = 0.5, z = D / 2;
     g.add(mesh(cyl(0.075, 3.4, 32), steel(), 0, -0.55, -0.62));
@@ -415,12 +415,12 @@ const BUILD = {
     const gland = mesh(cyl(0.07, 0.1, 24), mat(0x2b3133, { rough: 0.6 }), -0.4, -H / 2 - 0.03, 0); box.add(gland);
     box.rotation.x = -0.3; box.position.set(0, 0.1, 0); g.add(box);
     // bracket: a clamp on the pole and an arm to the back of the box
-    g.add(mesh(rbox(0.3, 0.24, 0.5, 0.05), mat(0x8f9793, { metal: 0.9, rough: 0.4 }), 0, 0.05, -0.42));
-    g.add(mesh(cyl(0.12, 0.24, 32), mat(0x8f9793, { metal: 0.9, rough: 0.4 }), 0, 0.05, -0.62));
+    g.add(mesh(rbox(0.3, 0.24, 0.5, 0.05), mat(0x8f9297, { metal: 0.9, rough: 0.4 }), 0, 0.05, -0.42));
+    g.add(mesh(cyl(0.12, 0.24, 32), mat(0x8f9297, { metal: 0.9, rough: 0.4 }), 0, 0.05, -0.62));
     g.scale.setScalar(0.88); g.position.y = -0.04; return g;
   },
 
-  // sHub: a post station you carry by its handle, the size of a lantern. The e-paper screen shows the
+  // Molecule: a post station you carry by its handle, the size of a lantern. The e-paper screen shows the
   // Wi-Fi code, the grille is the announcement speaker, and any phone joins from its browser.
   shub(f) {
     const g = new THREE.Group(), W = 1.9, H = 2.1, D = 1.0, z = D / 2;
@@ -432,9 +432,9 @@ const BUILD = {
       qr(c, 36, 60, 384, 25, '#15181a');
       c.fillStyle = '#15181a'; c.font = mono(30, 700); c.fillText('WI-FI POSKO', 462, 104);
       c.font = font(BRAND.wifi.length > 12 ? 50 : 60, 800); c.fillText(BRAND.wifi, 460, 178);
-      c.font = font(32, 600); c.fillStyle = '#4c5350'; c.fillText('Tanpa kata sandi.', 462, 236); c.fillText('Tanpa aplikasi.', 462, 280);
+      c.font = font(32, 600); c.fillStyle = '#4c4e53'; c.fillText('Tanpa kata sandi.', 462, 236); c.fillText('Tanpa aplikasi.', 462, 280);
       c.fillStyle = '#15181a'; c.fillRect(462, 318, 360, 3);
-      c.font = font(64, 800); c.fillText('37', 462, 400); c.font = font(30, 600); c.fillStyle = '#4c5350'; c.fillText('HP tersambung', 556, 398);
+      c.font = font(64, 800); c.fillText('37', 462, 400); c.font = font(30, 600); c.fillStyle = '#4c4e53'; c.fillText('HP tersambung', 556, 398);
       c.font = mono(24, 700); c.fillText('Baterai 76% · LoRa aktif', 462, 448);
     })); ep.position.set(0, 0.4, z + 0.017); g.add(ep);
     const gr = grille(1.5, 0.42, 0.07, false, f.dark ? 'rgba(0,0,0,.6)' : undefined); gr.position.set(0, -0.42, z + 0.002); g.add(gr);
@@ -449,22 +449,22 @@ const BUILD = {
     g.scale.setScalar(0.9); g.position.y = -0.4; g.rotation.x = 0.06; return g;
   },
 
-  // sKom: a pocket messenger the shape of a LilyGo T-Deck or a BlackBerry: screen, keys, no SIM.
+  // Valence: a pocket messenger the shape of a LilyGo T-Deck or a BlackBerry: screen, keys, no SIM.
   skom(f) {
     const g = new THREE.Group(), W = 1.76, H = 3.0, D = 0.44, z = D / 2;
     g.add(mesh(slab(W, H, D, 0.32, 0.1), f.shell()));
     g.add(mesh(slab(W + 0.016, H + 0.016, 0.09, 0.328, 0.02), f.band()));
     g.add(mesh(slab(1.52, 1.24, 0.03, 0.12, 0.012), glass(), 0, 0.7, z));
     const scr = face(1.42, 1.14, canvasTex(710, 570, (c, w, h) => {
-      c.fillStyle = '#f4f7f5'; c.beginPath(); c.roundRect(0, 0, w, h, 22); c.fill();
-      c.fillStyle = '#7b867f'; c.font = mono(22, 700); c.fillText('LoRa · 3 lompatan', 28, 44); c.textAlign = 'right'; c.fillText('82%', w - 28, 44); c.textAlign = 'left';
+      c.fillStyle = '#f4f5f7'; c.beginPath(); c.roundRect(0, 0, w, h, 22); c.fill();
+      c.fillStyle = '#7b7f86'; c.font = mono(22, 700); c.fillText('LoRa · 3 lompatan', 28, 44); c.textAlign = 'right'; c.fillText('82%', w - 28, 44); c.textAlign = 'left';
       c.fillStyle = C.sos; c.beginPath(); c.roundRect(24, 66, w - 48, 104, 22); c.fill();
       c.fillStyle = '#fff'; c.font = font(38); c.fillText('SOS · Sari', 48, 114); c.font = font(26, 600); c.fillStyle = '#ffd9d6'; c.fillText('2,4 km ke barat laut · baterai 21%', 48, 150);
-      c.fillStyle = '#fff'; c.strokeStyle = '#dfe6e1'; c.lineWidth = 3; c.beginPath(); c.roundRect(24, 196, 430, 92, 22); c.fill(); c.stroke();
-      c.fillStyle = '#0c1610'; c.font = font(30, 600); c.fillText('Pos 2 aman, 14 orang', 46, 254);
-      c.fillStyle = C.green; c.beginPath(); c.roundRect(w - 24 - 400, 312, 400, 92, 22); c.fill();
+      c.fillStyle = '#fff'; c.strokeStyle = '#dfe1e6'; c.lineWidth = 3; c.beginPath(); c.roundRect(24, 196, 430, 92, 22); c.fill(); c.stroke();
+      c.fillStyle = '#0c0f16'; c.font = font(30, 600); c.fillText('Pos 2 aman, 14 orang', 46, 254);
+      c.fillStyle = C.band; c.beginPath(); c.roundRect(w - 24 - 400, 312, 400, 92, 22); c.fill();
       c.fillStyle = '#fff'; c.fillText('Tim menuju lokasi', w - 24 - 376, 370);
-      c.strokeStyle = '#cfd8d2'; c.beginPath(); c.roundRect(24, 462, w - 48, 78, 39); c.stroke(); c.fillStyle = '#9aa69f'; c.font = font(28, 500); c.fillText('Tulis pesan…', 56, 512);
+      c.strokeStyle = '#cfd2d8'; c.beginPath(); c.roundRect(24, 462, w - 48, 78, 39); c.stroke(); c.fillStyle = '#9a9ea6'; c.font = font(28, 500); c.fillText('Tulis pesan…', 56, 512);
     })); scr.position.set(0, 0.7, z + 0.017); g.add(scr);
     // navigation row and keyboard
     const keyM = mat(f.key, { rough: 0.5 }), dark = mat(f.keyAlt, { rough: 0.55 });
@@ -482,7 +482,7 @@ const BUILD = {
     g.scale.setScalar(0.84); g.position.y = -0.42; return g;
   },
 
-  // sCard: a group ID card the shape of a SenseCAP T1000 card tracker, worn on a lanyard.
+  // Proton: a group ID card the shape of a SenseCAP T1000 card tracker, worn on a lanyard.
   scard(f) {
     const g = new THREE.Group(), W = 1.72, H = 2.66, D = 0.16, z = D / 2;
     const slot = () => hole(0, H / 2 - 0.2, 0.5, 0.1, 0.05);
@@ -490,15 +490,15 @@ const BUILD = {
     g.add(mesh(slab(W + 0.014, H + 0.014, 0.045, 0.207, 0.012, [slot()]), f.band()));
     const id = face(1.5, 1.62, canvasTex(750, 810, (c, w, h) => {
       c.fillStyle = '#fff'; c.beginPath(); c.roundRect(0, 0, w, h, 34); c.fill();
-      c.save(); c.beginPath(); c.roundRect(0, 0, w, h, 34); c.clip(); c.fillStyle = C.green; c.fillRect(0, 0, w, 190); c.restore();
-      c.fillStyle = '#fff'; c.font = font(46, 800); c.fillText(BRAND.name, 44, 86); c.font = mono(26, 700); c.fillStyle = '#b9e5cb'; c.fillText('KARTU ROMBONGAN', 44, 138);
-      c.fillStyle = '#e6ece8'; c.beginPath(); c.arc(132, 330, 88, 0, 7); c.fill();
-      c.save(); c.beginPath(); c.arc(132, 330, 88, 0, 7); c.clip(); c.fillStyle = '#b6c2bb'; c.beginPath(); c.arc(132, 304, 36, 0, 7); c.fill(); c.beginPath(); c.arc(132, 420, 74, 0, 7); c.fill(); c.restore();
-      c.fillStyle = '#0c1610'; c.font = font(52, 800); c.fillText('Siti Aminah', 250, 316); c.font = font(32, 600); c.fillStyle = '#5c6862'; c.fillText('Rombongan 12 · Bus B', 250, 366);
-      c.fillStyle = '#eef3f0'; c.beginPath(); c.roundRect(44, 470, w - 88, 296, 26); c.fill();
-      qr(c, 70, 496, 244, 21, '#0c1610');
-      c.fillStyle = '#5c6862'; c.font = mono(24, 700); c.fillText('KETUA REGU', 350, 536); c.fillStyle = '#0c1610'; c.font = font(36, 700); c.fillText('Pak Hasan', 350, 584);
-      c.fillStyle = '#5c6862'; c.font = mono(24, 700); c.fillText('HOTEL', 350, 652); c.fillStyle = '#0c1610'; c.font = font(36, 700); c.fillText('Al Safwah 1204', 350, 700);
+      c.save(); c.beginPath(); c.roundRect(0, 0, w, h, 34); c.clip(); c.fillStyle = C.band; c.fillRect(0, 0, w, 190); c.restore();
+      c.fillStyle = '#fff'; c.font = font(46, 800); c.fillText(BRAND.name, 44, 86); c.font = mono(26, 700); c.fillStyle = '#b9c8e5'; c.fillText('KARTU ROMBONGAN', 44, 138);
+      c.fillStyle = '#e6e8ec'; c.beginPath(); c.arc(132, 330, 88, 0, 7); c.fill();
+      c.save(); c.beginPath(); c.arc(132, 330, 88, 0, 7); c.clip(); c.fillStyle = '#b6bac2'; c.beginPath(); c.arc(132, 304, 36, 0, 7); c.fill(); c.beginPath(); c.arc(132, 420, 74, 0, 7); c.fill(); c.restore();
+      c.fillStyle = '#0c0f16'; c.font = font(52, 800); c.fillText('Siti Aminah', 250, 316); c.font = font(32, 600); c.fillStyle = '#5c6068'; c.fillText('Rombongan 12 · Bus B', 250, 366);
+      c.fillStyle = '#eef0f3'; c.beginPath(); c.roundRect(44, 470, w - 88, 296, 26); c.fill();
+      qr(c, 70, 496, 244, 21, '#0c0f16');
+      c.fillStyle = '#5c6068'; c.font = mono(24, 700); c.fillText('KETUA REGU', 350, 536); c.fillStyle = '#0c0f16'; c.font = font(36, 700); c.fillText('Pak Hasan', 350, 584);
+      c.fillStyle = '#5c6068'; c.font = mono(24, 700); c.fillText('HOTEL', 350, 652); c.fillStyle = '#0c0f16'; c.font = font(36, 700); c.fillText('Al Safwah 1204', 350, 700);
     })); id.position.set(0, 0.2, z + 0.003); g.add(id);
     const k = sosKey(0.15, { text: false }); k.position.set(0.52, -0.96, z - 0.004); g.add(k);
     const bar = lightBar(0.26, 0.04); bar.position.set(0.1, -0.96, z - 0.004); g.add(bar);
@@ -508,13 +508,13 @@ const BUILD = {
     [-1, 1].forEach((s) => { const st = mesh(rbox(0.2, 1.6, 0.02, 0.008), strapM, s * 0.2, H / 2 + 0.74, s * 0.012); st.rotation.z = -s * 0.2; g.add(st); });
     g.add(mesh(rbox(0.26, 0.2, 0.05, 0.02), steel(), 0, H / 2 - 0.02, 0), mesh(rbox(0.34, 0.08, 0.06, 0.02), steel(), 0, H / 2 - 0.16, 0));
     const back = face(1.2, 0.4, canvasTex(720, 240, (c) => {
-      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(44, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.scard, 360, 70);
+      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(44, 700); c.fillText(BRAND.devices.scard, 360, 70);
       c.font = mono(28, 500); c.fillText('Bluetooth LE · LoRa · GPS', 360, 130); c.fillText('Isi ulang USB-C · IP65', 360, 178);
     })); back.rotation.y = PI; back.position.set(0, -0.4, -z - 0.003); g.add(back);
     g.scale.setScalar(0.86); g.position.y = -0.7; return g;
   },
 
-  // sHome: a bedside lamp the size of a smart speaker. It lights itself when the power fails and
+  // Photon: a bedside lamp the size of a smart speaker. It lights itself when the power fails and
   // sounds when a family member presses SOS on a tag or a band.
   shome(f) {
     const g = new THREE.Group(), R = 0.86;
@@ -533,7 +533,7 @@ const BUILD = {
     g.scale.setScalar(1.14); g.position.y = -0.5; return g;
   },
 
-  // sSirine: a village siren on a pole. A horn, a strobe, its own solar panel, and the same radio.
+  // Resonance: a village siren on a pole. A horn, a strobe, its own solar panel, and the same radio.
   ssiren(f) {
     const g = new THREE.Group(), W = 1.2, H = 1.36, D = 0.56, z = D / 2;
     g.add(mesh(cyl(0.075, 3.6, 32), steel(), 0, -0.7, -0.5));
@@ -544,7 +544,7 @@ const BUILD = {
     const pts = []; for (let i = 0; i <= 24; i++) { const t = i / 24; pts.push([0.09 + 0.5 * t ** 2.3, t * 0.62]); }
     horn.add(mesh(lathe([...pts, [0.62, 0.64], [0.64, 0.62], [0.63, 0.58]], 96), mat(f.dark ? GRAPHITE : SHELL, { rough: 0.45, coat: 0.3, side: THREE.DoubleSide })));
     horn.add(mesh(lathe(pts.map(([r, y]) => [r * 0.97, y + 0.004]), 96), mat(0x23292a, { rough: 0.7, side: THREE.BackSide })));
-    horn.add(mesh(cyl(0.12, 0.3, 32), mat(GREEN, { rough: 0.7 }), 0, -0.1, 0));
+    horn.add(mesh(cyl(0.12, 0.3, 32), mat(BAND, { rough: 0.7 }), 0, -0.1, 0));
     horn.add(mesh(new THREE.SphereGeometry(0.1, 24, 16), mat(0x3a4144, { rough: 0.5 }), 0, 0.2, 0));
     horn.rotation.x = PI / 2 - 0.12; horn.position.set(0, -0.26, z + 0.16); g.add(horn);
     // strobe
@@ -552,7 +552,7 @@ const BUILD = {
     g.add(mesh(lathe([[0.17, 0], [0.17, 0.16], [0.15, 0.24], [0.1, 0.3], [0, 0.32]], 48), new THREE.MeshPhysicalMaterial({ color: 0xff7a1a, emissive: 0xff5a00, emissiveIntensity: 0.9, roughness: 0.15, clearcoat: 1, transparent: true, opacity: 0.92 }), 0, 0.58, 0));
     // solar panel on an arm, antenna
     const sp = solarPanel(1.3, 0.8, 4, 2); sp.rotation.x = -PI / 2 + 0.5; sp.position.set(0, 1.42, -0.4); g.add(sp);
-    g.add(mesh(rbox(0.2, 0.16, 0.5, 0.04), mat(0x8f9793, { metal: 0.9, rough: 0.4 }), 0, -0.2, -0.36));
+    g.add(mesh(rbox(0.2, 0.16, 0.5, 0.04), mat(0x8f9297, { metal: 0.9, rough: 0.4 }), 0, -0.2, -0.36));
     const a = whip(0.7, 0.04); a.position.set(-0.44, 0.46, -0.1); g.add(a);
     const nm = nameplate(0.085, f.ink); nm.position.set(0.02, 0.37, z + 0.003); g.add(nm);
     const l = led(LEAF, 0.028); l.position.set(0.42, 0.3, z); g.add(l);
@@ -564,7 +564,7 @@ const BUILD = {
   // Shared language: a machined metal frame, flat satin panels, one black glass window, a line of
   // light, and SOS as a slim red key let into the frame, where a watch keeps its action button.
 
-  // sPower B: a slim magnetic power bank the shape of an Anker MagGo Slim. The antenna runs inside
+  // Nucleus B: a slim magnetic power bank the shape of an Anker MagGo Slim. The antenna runs inside
   // the frame as in a phone, the screen sits behind a glass visor and the torch is a strip of light.
   'spower-b'(f) {
     const g = new THREE.Group(), W = 1.7, H = 2.92, D = 0.4, z = D / 2, R = 0.32, pw = W - 0.1, ph = H - 0.1, pr = R - 0.05, zf = z + 0.009;
@@ -574,11 +574,11 @@ const BUILD = {
     const vw = pw - 0.1, vh = 0.86, vy = ph / 2 - 0.05 - vh / 2;
     g.add(mesh(slab(vw, vh, 0.02, [0.08, pr - 0.05, pr - 0.05, 0.08], 0.006), glass(), 0, vy, z + 0.003));
     const st = face(vw - 0.16, vh - 0.16, canvasTex(952, 490, (c, w) => {
-      c.textBaseline = 'alphabetic'; c.fillStyle = '#f4f7f5'; c.font = font(210, 700); c.fillText('82', -6, 236);
-      const tw = c.measureText('82').width; c.font = font(84, 600); c.fillStyle = '#8fa097'; c.fillText('%', tw + 8, 236);
+      c.textBaseline = 'alphabetic'; c.fillStyle = '#f4f5f7'; c.font = font(210, 700); c.fillText('82', -6, 236);
+      const tw = c.measureText('82').width; c.font = font(84, 600); c.fillStyle = '#8f95a0'; c.fillText('%', tw + 8, 236);
       c.font = mono(40, 700); c.fillText('BATERAI', 2, 318);
       c.textAlign = 'right'; c.fillText('HP DI MESH', w - 2, 318);
-      c.fillStyle = '#f4f7f5'; c.font = font(120, 700); c.fillText('12', w, 236);
+      c.fillStyle = '#f4f5f7'; c.font = font(120, 700); c.fillText('12', w, 236);
       const bx = w - c.measureText('12').width - 40; c.fillStyle = C.leaf;
       [0, 1, 2, 3].forEach((i) => { c.globalAlpha = i < 3 ? 1 : 0.3; c.beginPath(); c.roundRect(bx - (4 - i) * 38, 236 - 30 - i * 24, 26, 30 + i * 24, 7); c.fill(); });
       c.globalAlpha = 1; c.fillStyle = 'rgba(255,255,255,.16)'; c.beginPath(); c.roundRect(0, 416, w, 14, 7); c.fill();
@@ -594,7 +594,7 @@ const BUILD = {
     g.add(mesh(deck(0.62, 0.14, 0.02, 0.07, 0.005), mat(0x101314, { rough: 0.6 }), -0.08, H / 2 - 0.006, 0));
     g.add(mesh(deck(0.54, 0.075, 0.02, 0.037, 0.005), mat(WARM, { glow: 1.5, rough: 0.2 }), -0.08, H / 2 - 0.001, 0));
     g.add(mesh(cyl(0.078, 0.014, 28), steel(), 0.42, H / 2 + 0.002, 0), mesh(cyl(0.064, 0.036, 28), rubber(), 0.42, H / 2 + 0.018, 0));
-    const line = mat(f.dark ? 0x2a2f31 : 0x9aa19d, { rough: 0.7 });
+    const line = mat(f.dark ? 0x2a2f31 : 0x9a9ca1, { rough: 0.7 });
     [-1, 1].forEach((sx) => [-1, 1].forEach((sy) => g.add(mesh(new THREE.BoxGeometry(0.012, 0.018, D - 0.02), line, sx * (W / 2 - 0.0045), sy * (H / 2 - 0.42), 0))));
     // bottom edge: USB-C between two rows of speaker holes
     const p = usbC(0.25); p.rotation.x = PI / 2; p.position.set(0, -H / 2 + 0.004, 0); g.add(p);
@@ -607,13 +607,13 @@ const BUILD = {
     const ring = mesh(new THREE.TorusGeometry(0.56, 0.012, 8, 96), mat(f.soft, { rough: 0.55 }), 0, 0.46, -zf + 0.002); ring.scale.z = 0.4; g.add(ring);
     const plate = face(1.1, 0.5, canvasTex(660, 300, (c) => {
       c.fillStyle = f.mute; c.textAlign = 'center';
-      c.font = font(40, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.spower, 330, 60);
+      c.font = font(40, 700); c.fillText(BRAND.devices.spower, 330, 60);
       c.font = mono(26, 500); ['10.000 mAh · 37 Wh · USB-C 20 W', 'LoRa 920–923 MHz · Bluetooth LE · Wi-Fi', 'Model konsep · bukan untuk dijual'].forEach((t, i) => c.fillText(t, 330, 126 + i * 46));
     })); plate.rotation.y = PI; plate.position.set(0, -0.86, -zf); g.add(plate);
     g.scale.setScalar(0.9); g.position.set(0.04, -0.1, 0); return g;
   },
 
-  // sTag B: a slim metal tag the shape of a Tile Pro or a Pebblebee Clip, on a woven loop. SOS is a
+  // Ion B: a slim metal tag the shape of a Tile Pro or a Pebblebee Clip, on a woven loop. SOS is a
   // squeeze of the two red keys at once, which a pocket or a bag cannot do by accident.
   'stag-b'(f) {
     const g = new THREE.Group(), W = 1.24, H = 2.2, D = 0.3, z = D / 2, R = 0.4, sy = H / 2 - 0.3, zf = z + 0.009;
@@ -632,13 +632,13 @@ const BUILD = {
     g.add(mesh(band(0.27, 0.34, 0.4, 0.028, 120, 14).rotateY(PI / 2), woven(f.loop, 20, 6), 0, sy + 0.34, 0));
     [0, 1].forEach((i) => { const r = mesh(new THREE.TorusGeometry(0.26, 0.02, 12, 72), steel(), i * 0.02, sy + 0.89, i * 0.014); r.rotation.y = 0.5; g.add(r); });
     const back = face(0.9, 0.34, canvasTex(540, 200, (c) => {
-      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.name + ' ' + (BRAND.devices.stagslim || BRAND.devices.stag), 270, 56);
+      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText((BRAND.devices.stagslim || BRAND.devices.stag), 270, 56);
       c.font = mono(26, 500); c.fillText('Bluetooth LE · CR2032', 270, 108); c.fillText('ID 3F2A', 270, 152);
     })); back.rotation.y = PI; back.position.set(0, -0.2, -zf); g.add(back);
     g.scale.setScalar(0.98); g.position.y = -0.52; return g;
   },
 
-  // sTag C: a pebble with its own loop, the shape of a Chipolo Loop or a Pebblebee Clip, so it hangs
+  // Ion C: a pebble with its own loop, the shape of a Chipolo Loop or a Pebblebee Clip, so it hangs
   // on a bag, a belt loop or a bunch of keys with no extra ring. The whole face is the SOS key: it
   // sits level with the panel inside a thin red ring, easy to find by touch and quiet to look at.
   'stag-c'(f) {
@@ -662,13 +662,13 @@ const BUILD = {
     g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 160, 0.056, 20), mat(f.loop, { rough: 0.88 })));
     g.add(mesh(cyl(0.082, 0.07, 28), f.metal(), -sx, H / 2 + 0.03, 0), mesh(cyl(0.082, 0.13, 28), steel(), sx, H / 2 + 0.06, 0));
     const back = face(0.9, 0.34, canvasTex(540, 200, (c) => {
-      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.stag, 270, 56);
+      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.devices.stag, 270, 56);
       c.font = mono(26, 500); c.fillText('Bluetooth LE · CR2032', 270, 108); c.fillText('ID 3F2A', 270, 152);
     })); back.rotation.y = PI; back.position.set(0, -0.1, -zf); g.add(back);
     g.scale.setScalar(1.2); g.position.y = -0.64; return g;
   },
 
-  // sBand B: a knitted strap and a slim metal pod, the shape of a WHOOP or an Amazfit Helio Strap.
+  // Orbit B: a knitted strap and a slim metal pod, the shape of a WHOOP or an Amazfit Helio Strap.
   // No screen to scratch or charge every night: a line of light, and the SOS key on the pod's side.
   'sband-b'(f) {
     const g = new THREE.Group(), rx = 1.25, ry = 1.0, py = ry + 0.075;
@@ -677,7 +677,7 @@ const BUILD = {
     g.add(mesh(deck(1.0, 0.68, 0.2, 0.2, 0.05), f.metal(), 0, py, 0));
     g.add(mesh(deck(0.9, 0.58, 0.03, 0.15, 0.01), glass(), 0, py + 0.092, 0));
     const bar = lightBar(0.3, 0.03); bar.rotation.x = -PI / 2; bar.position.set(0, py + 0.1, -0.1); g.add(bar);
-    const nm = capsPlate(0.056, 'rgba(235,240,237,.82)'); nm.rotation.x = -PI / 2; nm.position.set(0, py + 0.109, 0.11); g.add(nm);
+    const nm = capsPlate(0.056, 'rgba(235,237,240,.82)'); nm.rotation.x = -PI / 2; nm.position.set(0, py + 0.109, 0.11); g.add(nm);
     const k = actionKey(0.34, 0.08, 1); k.rotation.set(0, 0, PI / 2); k.position.set(0.16, py, 0.336); g.add(k);
     g.add(mesh(deck(0.36, 0.7, 0.14, 0.05, 0.022), f.metal(), 0, -ry, 0)); // clasp
     g.add(mesh(new THREE.BoxGeometry(0.014, 0.146, 0.5), mat(0x101314, { rough: 0.7 }), 0, -ry, 0));
@@ -688,13 +688,13 @@ const BUILD = {
   // Things people buy for another reason and use every day. Each one is also a hop on the mesh, so
   // the network grows while nobody is thinking about emergencies. They wear the design B language.
 
-  // sGate: the reader at a school gate, the size of a door-entry panel. It hears a child's sCard as
+  // Catalyst: the reader at a school gate, the size of a door-entry panel. It hears a child's Proton as
   // the child walks through (Bluetooth, the way a campus gateway hears a badge), so nobody taps or
-  // queues. The ring turns green, the screen counts who is in, and the parents' phones get the word.
+  // queues. The ring lights blue, the screen counts who is in, and the parents' phones get the word.
   sgate(f) {
     const g = new THREE.Group(), W = 1.36, H = 2.56, D = 0.36, z = D / 2, R = 0.44, pw = W - 0.1, ph = H - 0.1, pr = R - 0.05, zf = z + 0.009;
     // the gate post it is screwed to, and its mounting plate
-    g.add(mesh(rbox(0.56, 4.4, 0.56, 0.06), mat(f.dark ? 0xb4bab6 : 0x4b5356, { metal: 0.7, rough: 0.5 }), 0, -0.8, -z - 0.4));
+    g.add(mesh(rbox(0.56, 4.4, 0.56, 0.06), mat(f.dark ? 0xb4b6ba : 0x4b5356, { metal: 0.7, rough: 0.5 }), 0, -0.8, -z - 0.4));
     g.add(mesh(slab(W - 0.36, H - 0.6, 0.14, 0.18, 0.03), mat(0x1c2122, { rough: 0.75 }), 0, 0, -z - 0.06));
     g.add(mesh(slab(W, H, D, R, 0.05), f.metal()));
     [1, -1].forEach((s) => g.add(mesh(slab(pw, ph, 0.03, pr, 0.01), f.panel(), 0, 0, s * (z - 0.008))));
@@ -702,22 +702,22 @@ const BUILD = {
     const vw = pw - 0.1, vh = 0.9, vy = ph / 2 - 0.05 - vh / 2;
     g.add(mesh(slab(vw, vh, 0.02, [0.08, pr - 0.05, pr - 0.05, 0.08], 0.006), glass(), 0, vy, z + 0.003));
     const st = face(vw - 0.14, vh - 0.14, canvasTex(760, 566, (c, w) => {
-      c.textBaseline = 'alphabetic'; c.fillStyle = '#8fa097'; c.font = mono(40, 700); c.fillText('GERBANG 1', 0, 44);
-      c.textAlign = 'right'; c.fillStyle = '#f4f7f5'; c.fillText('06.52', w, 44); c.textAlign = 'left';
+      c.textBaseline = 'alphabetic'; c.fillStyle = '#8f95a0'; c.font = mono(40, 700); c.fillText('GERBANG 1', 0, 44);
+      c.textAlign = 'right'; c.fillStyle = '#f4f5f7'; c.fillText('06.52', w, 44); c.textAlign = 'left';
       c.font = font(196, 700); c.fillText('312', -6, 280);
-      const tw = c.measureText('312').width; c.font = font(76, 600); c.fillStyle = '#8fa097'; c.fillText('/340', tw + 8, 280);
+      const tw = c.measureText('312').width; c.font = font(76, 600); c.fillStyle = '#8f95a0'; c.fillText('/340', tw + 8, 280);
       c.font = mono(40, 700); c.fillText('SUDAH MASUK', 2, 350);
-      c.fillStyle = 'rgba(127,224,164,.16)'; c.beginPath(); c.roundRect(0, 416, w, 136, 44); c.fill();
+      c.fillStyle = 'rgba(127,159,224,.16)'; c.beginPath(); c.roundRect(0, 416, w, 136, 44); c.fill();
       c.fillStyle = C.leaf; c.beginPath(); c.arc(70, 484, 40, 0, 7); c.fill();
-      c.strokeStyle = '#06110b'; c.lineWidth = 11; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(51, 486); c.lineTo(65, 500); c.lineTo(91, 468); c.stroke();
-      c.fillStyle = '#f4f7f5'; c.font = font(62, 700); c.fillText('Rania · 4B', 136, 506);
+      c.strokeStyle = '#060a11'; c.lineWidth = 11; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(51, 486); c.lineTo(65, 500); c.lineTo(91, 468); c.stroke();
+      c.fillStyle = '#f4f5f7'; c.font = font(62, 700); c.fillText('Rania · 4B', 136, 506);
     })); st.position.set(0, vy, z + 0.0145); g.add(st);
-    // the reading ring: green as a card passes
+    // the reading ring: lit as a card passes
     const ry = -0.22, rr = 0.33;
     g.add(mesh(zLathe([[0, 0], [rr, 0], [rr, 0.008], [0, 0.008]], 72), glass(), 0, ry, z + 0.002));
     const halo = mesh(new THREE.TorusGeometry(rr + 0.04, 0.017, 10, 80), mat(LEAF, { glow: 1.6, rough: 0.3 }), 0, ry, z + 0.006); halo.scale.z = 0.5; g.add(halo);
     const ic = face(0.44, 0.44, canvasTex(256, 256, (c) => {
-      c.strokeStyle = '#e4ebe7'; c.lineWidth = 11; c.lineCap = 'round';
+      c.strokeStyle = '#e4e6eb'; c.lineWidth = 11; c.lineCap = 'round';
       c.beginPath(); c.roundRect(36, 86, 104, 84, 14); c.stroke(); c.beginPath(); c.moveTo(58, 146); c.lineTo(96, 146); c.stroke();
       [34, 60, 86].forEach((r) => { c.beginPath(); c.arc(138, 128, r, -0.62, 0.62); c.stroke(); });
     })); ic.position.set(0.02, ry, z + 0.012); g.add(ic);
@@ -730,13 +730,13 @@ const BUILD = {
     const a = stubby(0.52, 0.07); a.position.set(0.36, H / 2 - 0.01, 0); g.add(a);
     g.add(mesh(cyl(0.07, 0.12, 24), mat(0x23292a, { rough: 0.6 }), 0, -H / 2 - 0.04, -0.04));
     const back = face(1.0, 0.42, canvasTex(600, 252, (c) => {
-      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.sgate, 300, 60);
+      c.fillStyle = f.mute; c.textAlign = 'center'; c.font = font(40, 700); c.fillText(BRAND.devices.sgate, 300, 60);
       c.font = mono(26, 500); ['Bluetooth LE · LoRa · Wi-Fi', 'Listrik 5 V atau PoE · IP65'].forEach((t, i) => c.fillText(t, 300, 122 + i * 46));
     })); back.rotation.y = PI; back.position.set(0, 0.94, -zf); g.add(back);
     g.scale.setScalar(0.88); g.position.set(0, -0.2, 0); return g;
   },
 
-  // sTalk: a talk key on a clip, the size of a hockey puck. Like a Milo communicator or the shoulder
+  // Bond: a talk key on a clip, the size of a hockey puck. Like a Milo communicator or the shoulder
   // microphone of a guard's radio: press and talk to the group while the phone stays in the pocket.
   stalk(f) {
     const g = new THREE.Group(), W = 1.44, H = 2.36, D = 0.46, z = D / 2, R = 0.56, zf = z + 0.009, ky = -0.42, kr = 0.47;
@@ -747,12 +747,12 @@ const BUILD = {
     const gr = grille(0.7, 0.5, 0.07, false, f.dark ? 'rgba(0,0,0,.62)' : undefined); gr.position.set(0, 0.66, zf); g.add(gr);
     g.add(mesh(slab(0.34, 0.085, 0.02, 0.042, 0.006), glass(), 0, 0.22, z + 0.003));
     const bar = lightBar(0.18, 0.024); bar.position.set(0, 0.22, z + 0.006); g.add(bar);
-    // the talk key: half the face, dished for the thumb, inside a ring that lights green
+    // the talk key: half the face, dished for the thumb, inside a ring that lights up
     g.add(mesh(new THREE.RingGeometry(kr - 0.058, kr + 0.004, 72), mat(LEAF, { glow: 0.95, rough: 0.4 }), 0, ky, z + 0.0012));
     const kc = kr - 0.034;
     g.add(mesh(zLathe([[kc, 0], [kc, 0.016], [kc * 0.955, 0.034], [kc * 0.6, 0.018], [0, 0.012]], 72), mat(f.dark ? 0x30373a : 0x22282a, { rough: 0.82 }), 0, ky, z - 0.004));
     const mic = face(0.42, 0.42, canvasTex(256, 256, (c) => {
-      c.fillStyle = c.strokeStyle = '#e9efeb'; c.lineWidth = 13; c.lineCap = 'round';
+      c.fillStyle = c.strokeStyle = '#e9ebef'; c.lineWidth = 13; c.lineCap = 'round';
       c.beginPath(); c.roundRect(101, 40, 54, 104, 27); c.fill();
       c.beginPath(); c.arc(128, 112, 56, 0.08 * PI, 0.92 * PI); c.stroke();
       c.beginPath(); c.moveTo(128, 170); c.lineTo(128, 208); c.moveTo(96, 210); c.lineTo(160, 210); c.stroke();
@@ -771,7 +771,7 @@ const BUILD = {
     g.scale.setScalar(1.0); g.position.y = -0.42; return g;
   },
 
-  // sRide: a helmet intercom of the slim, antenna-less kind (Cardo Packtalk Edge, Sena 50S), drawn at
+  // Isotope: a helmet intercom of the slim, antenna-less kind (Cardo Packtalk Edge, Sena 50S), drawn at
   // their size: about 86 x 42 x 20 mm on a helmet 35 cm long. It snaps onto a cradle clamped to the
   // helmet's edge and its dial is worked with a gloved hand; the microphone and the speakers sit
   // inside the helmet. Shown on a full-face helmet.
@@ -804,7 +804,7 @@ const BUILD = {
       for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) { const a = j * (nu + 1) + i, b = a + 1, c = a + nu + 1, d = c + 1; idx.push(a, c, b, b, c, d); }
       const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('normal', new THREE.Float32BufferAttribute(pos.slice(), 3)); geo.setIndex(idx); return geo;
     };
-    const lac = mat(f.dark ? 0xe6e8e3 : 0x2c3336, { rough: 0.34, coat: 1, coatRough: 0.1 }), dark = () => mat(0x0c0e0f, { rough: 0.8 });
+    const lac = mat(f.dark ? 0xe3e5e8 : 0x2c3336, { rough: 0.34, coat: 1, coatRough: 0.1 }), dark = () => mat(0x0c0e0f, { rough: 0.8 });
     hel.add(mesh(wrap(new THREE.SphereGeometry(1, 128, 80, 0, 2 * PI, 0, CUT)), lac));
     // the rubber edge and the dark of the opening
     const rim = []; for (let i = 0; i < 96; i++) rim.push(P(i / 96 * 2 * PI, CUT, -0.02));
@@ -841,7 +841,7 @@ const BUILD = {
     g.scale.setScalar(0.9); g.position.set(0.02, -0.16, 0); return g;
   },
 
-  // sRide off the helmet: the unit on its cradle, and under it what goes inside the helmet. Two flat
+  // Isotope off the helmet: the unit on its cradle, and under it what goes inside the helmet. Two flat
   // 40 mm speakers for the ear pockets and the microphone on its boom, each on a thin lead.
   'sride-u'(f) {
     const g = new THREE.Group(), u = rideUnit(f), pad = () => mat(0x15191a, { rough: 0.8 });
@@ -857,11 +857,11 @@ const BUILD = {
     g.position.set(0, -0.36, 0); return g;
   },
 
-  // sLamp: an all-in-one solar street light, the kind a village already buys (Philips SunStay,
+  // Plasma: an all-in-one solar street light, the kind a village already buys (Philips SunStay,
   // SmartBright): the lid is the panel, the battery is inside, the lamp is underneath. The repeater
   // rides in the head, so every lamp post is a hop, at the best height there is.
   slamp(f) {
-    const g = new THREE.Group(), head = new THREE.Group(), W = 2.2, L = 1.0, T = 0.2, px = -1.16, grey = () => mat(0x8f9793, { metal: 0.9, rough: 0.4 });
+    const g = new THREE.Group(), head = new THREE.Group(), W = 2.2, L = 1.0, T = 0.2, px = -1.16, grey = () => mat(0x8f9297, { metal: 0.9, rough: 0.4 });
     g.add(mesh(cyl(0.09, 4.2, 32), steel(), px, -0.95, 0));
     g.add(mesh(cyl(0.13, 0.34, 32), grey(), px, 0.98, 0));
     const arm = mesh(cyl(0.065, 0.56, 24), grey(), px + 0.26, 0.98, 0); arm.rotation.z = PI / 2; g.add(arm);
@@ -885,7 +885,7 @@ const BUILD = {
     g.scale.setScalar(0.92); g.position.set(-0.08, -0.16, 0); return g;
   },
 
-  // sSense: the home sensors. A gas detector the size of an Aqara, and a door sensor in two parts.
+  // Reagent: the home sensors. A gas detector the size of an Aqara, and a door sensor in two parts.
   // They sound in the house and on the phones of the family and the nearest neighbours, with no
   // internet. LPG is heavier than air, so this one goes low on the kitchen wall; the smoke detector
   // is the same shell on the ceiling.
@@ -897,16 +897,16 @@ const BUILD = {
     g.add(mesh(zLathe([[0, 0], [R - 0.07, 0], [R - 0.07, 0.012], [R - 0.08, 0.02], [0, 0.02]], 120), f.panel(), px, 0, z - 0.012));
     // the vents the air comes in through
     const vents = new THREE.Mesh(new THREE.RingGeometry(0.5, 0.75, 96), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, map: canvasTex(1024, 1024, (c) => {
-      c.translate(512, 512); c.fillStyle = f.dark ? 'rgba(0,0,0,.66)' : 'rgba(16,26,21,.6)';
+      c.translate(512, 512); c.fillStyle = f.dark ? 'rgba(0,0,0,.66)' : 'rgba(16,19,26,.6)';
       for (let i = 0; i < 40; i++) { c.save(); c.rotate(i * PI / 20); c.beginPath(); c.roundRect(-9, -496, 18, 150, 9); c.fill(); c.restore(); }
     }) }));
     { const uv = vents.geometry.attributes.uv, p = vents.geometry.attributes.position; for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.5 + p.getX(i) / 1.5, 0.5 + p.getY(i) / 1.5); }
     vents.position.set(px, 0, zf); g.add(vents);
-    // the test key in the middle, inside the ring that is green when the air is clean
+    // the test key in the middle, inside the ring that is lit when the air is clean
     const kr = 0.24;
     g.add(mesh(zLathe([[0, 0], [kr + 0.05, 0], [kr + 0.05, 0.008], [0, 0.008]], 72), glass(), px, 0, zf - 0.004));
     const halo = mesh(new THREE.TorusGeometry(kr, 0.016, 10, 72), mat(LEAF, { glow: 1.6, rough: 0.3 }), px, 0, zf + 0.004); halo.scale.z = 0.5; g.add(halo);
-    const lg = legend('UJI', '#e4ebe7', 0.085); lg.position.set(px, 0, zf + 0.008); g.add(lg);
+    const lg = legend('UJI', '#e4e6eb', 0.085); lg.position.set(px, 0, zf + 0.008); g.add(lg);
     const tp = legend('GAS LPG', f.print, 0.058); tp.position.set(px, 0.39, zf); g.add(tp);
     const nm = capsPlate(0.05, f.print); nm.position.set(px, -0.39, zf); g.add(nm);
     // the door sensor: the bar goes on the frame, the magnet on the door, the marks line up
@@ -924,10 +924,10 @@ const BUILD = {
     const plate = mesh(zLathe([[0, 0], [0.6, 0], [0.6, 0.016], [0, 0.016]], 72), mat(0x15191a, { rough: 0.8 }), px, 0, -z); plate.rotation.y = PI; g.add(plate);
     [0.4, -0.4].forEach((x) => g.add(mesh(slab(0.07, 0.2, 0.01, 0.035, 0.003), mat(0x050606, { rough: 1 }), px + x, 0.02, -z - 0.014)));
     const back = face(0.9, 0.5, canvasTex(540, 300, (c) => {
-      c.fillStyle = 'rgba(235,240,237,.62)'; c.textAlign = 'center'; c.font = font(38, 700); c.fillText(BRAND.name + ' ' + BRAND.devices.ssense, 270, 60);
+      c.fillStyle = 'rgba(235,237,240,.62)'; c.textAlign = 'center'; c.font = font(38, 700); c.fillText(BRAND.devices.ssense, 270, 60);
       c.font = mono(23, 500); ['Gas LPG: pasang rendah,', 'dekat kompor', 'Asap: pasang di plafon'].forEach((t, i) => c.fillText(t, 270, 126 + i * 42));
     })); back.rotation.y = PI; back.position.set(px, -0.02, -z - 0.019); g.add(back);
-    const tape = () => mat(0xb4bab5, { rough: 0.95 });
+    const tape = () => mat(0xb4b6ba, { rough: 0.95 });
     g.add(mesh(slab(bw - 0.12, bh - 0.2, 0.012, 0.1, 0.004), tape(), bx, 0, -0.163), mesh(slab(mw - 0.1, mh - 0.14, 0.012, 0.07, 0.004), tape(), mx, my, -0.163));
     g.rotation.x = 0.04; g.scale.setScalar(1.04); g.position.set(-0.02, -0.34, 0); return g;
   },
@@ -960,7 +960,7 @@ function makeView(el) {
   const fill = new THREE.DirectionalLight(0xfff2de, 0.3); fill.position.set(-3.5, 0.5, 4); scene.add(fill);
   const pivot = new THREE.Group(); scene.add(pivot);
   const shadow = face(3.0, 3.0, canvasTex(256, 256, (c) => {
-    const gr = c.createRadialGradient(128, 128, 10, 128, 128, 128); gr.addColorStop(0, 'rgba(8,16,12,.3)'); gr.addColorStop(1, 'rgba(8,16,12,0)');
+    const gr = c.createRadialGradient(128, 128, 10, 128, 128, 128); gr.addColorStop(0, 'rgba(8,11,16,.3)'); gr.addColorStop(1, 'rgba(8,11,16,0)');
     c.fillStyle = gr; c.fillRect(0, 0, 256, 256);
   }), { depthWrite: false });
   shadow.rotation.x = -PI / 2; shadow.position.y = -1.62; shadow.scale.y = 0.55; scene.add(shadow);
