@@ -20,17 +20,29 @@
   }
 
   // Sections that moved to another page: old links such as /#instal still arrive.
-  var en = document.documentElement.lang === 'en';
   var path = location.pathname.replace(/index\.html$/, '');
   var moved = {};
-  if (path === '/' || path === '/en/') {
-    moved = en
-      ? { '#install': '/en/install/', '#security': '/en/how-it-works/#keamanan', '#range': '/en/how-it-works/#jangkauan' }
-      : { '#instal': '/pasang/', '#keamanan': '/fitur/#keamanan', '#jangkauan': '/fitur/#jangkauan' };
-  } else if (path === '/fitur/') {
-    moved = { '#cerita': '/#cerita' };
+  if (path === '/') {
+    // "/" was the Indonesian home before English became the default, so its old #instal links land here too.
+    moved = { '#install': '/install/', '#security': '/how-it-works/#keamanan', '#range': '/how-it-works/#jangkauan',
+      '#instal': '/id/pasang/', '#keamanan': '/id/fitur/#keamanan', '#jangkauan': '/id/fitur/#jangkauan' };
+  } else if (path === '/id/') {
+    moved = { '#instal': '/id/pasang/', '#keamanan': '/id/fitur/#keamanan', '#jangkauan': '/id/fitur/#jangkauan' };
+  } else if (path === '/id/fitur/') {
+    moved = { '#cerita': '/id/#cerita' };
   }
   if (moved[location.hash]) location.replace(moved[location.hash]);
+
+  // English pages offer Indonesian to id-locale browsers, once, until dismissed.
+  var bar = document.querySelector('.sj-idbar'), seen = null;
+  try { seen = localStorage.getItem('sj-idbar'); } catch (e) {}
+  if (bar && !seen && (navigator.languages || [navigator.language]).some(function (l) { return /^id\b/i.test(l || ''); })) {
+    bar.hidden = false;
+    bar.querySelector('button').addEventListener('click', function () {
+      bar.hidden = true;
+      try { localStorage.setItem('sj-idbar', '1'); } catch (e) {}
+    });
+  }
 
   // Phone menu.
   var top = document.querySelector('.sj-top'), menu = document.querySelector('.sj-menu');

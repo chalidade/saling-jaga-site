@@ -96,3 +96,57 @@ code { font-family: var(--sj-mono); font-size: .88em; background: rgba(22, 119, 
   .sub-h { font-size: 20px; margin-top: 36px; }
   .why, .alt { padding: 20px; }
 }
+
+/* Docs layout (docs_layout in build.py, docs.js): a short header, the contents in a sticky sidebar and
+   one section at a time. Without JS (.docs without .on) the sections follow one another with a rule between. */
+.docs-page .phero { padding: calc(var(--sj-nav) + 48px) 0 44px; }
+.docs-page .phero h1 { font-size: clamp(32px, 3.6vw, 48px); }
+.docs-page .pfacts { margin-top: 28px; }
+.docs { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; align-items: start; padding-top: 56px; padding-bottom: 96px; scroll-margin-top: var(--sj-nav); }
+.docs-nav { position: sticky; top: calc(var(--sj-nav) + 24px); }
+.docs-nav p { font-family: var(--sj-mono); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fg3); }
+.docs-nav ol { list-style: none; margin: 12px 0 0; padding: 0; border-left: 1px solid var(--sj-line); counter-reset: d; }
+.docs-nav a { display: block; margin-left: -1px; padding: 8px 12px 8px 14px; border-left: 2px solid transparent; color: var(--sj-body); font-weight: 600; font-size: 14.5px; line-height: 1.35; text-decoration: none; }
+.docs-nav a::before { counter-increment: d; content: counter(d, decimal-leading-zero); font: 700 11px var(--sj-mono); color: var(--sj-muted); margin-right: 10px; }
+.docs-nav a:hover { color: var(--sj-ink); }
+.docs-nav a[aria-current] { color: var(--sj-leaf); border-left-color: var(--sj-leaf); }
+.docs-nav a[aria-current]::before { color: var(--sj-leaf); }
+.docs-nav a:focus-visible, .doc-pn a:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 2px; border-radius: 8px; }
+.doc { scroll-margin-top: calc(var(--sj-nav) + 16px); }
+.docs .rv { opacity: 1; transform: none; transition: none; } /* one section at a time: nothing to reveal on scroll */
+.doc [id] { scroll-margin-top: calc(var(--sj-nav) + 72px); }
+.docs:not(.on) .doc + .doc { margin-top: 64px; padding-top: 64px; border-top: 1px solid var(--sj-line); }
+.doc .head { margin-bottom: 28px; }
+.doc .head h2 { font-size: clamp(26px, 2.6vw, 34px); }
+.doc > :last-child { margin-bottom: 0; }
+.doc .why, .doc .alt { max-width: none; }
+.doc .sub-h { margin-top: 40px; }
+.doc .xview { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+.doc-pn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--sj-line); }
+.docs:not(.on) .doc-pn { display: none; }
+.doc-pn a { display: block; padding: 14px 18px; border: 1px solid var(--sj-line); border-radius: 14px; color: var(--sj-ink); font-weight: 700; text-decoration: none; background: #fff; }
+.doc-pn a:hover { border-color: var(--sj-leaf); }
+.doc-pn span { display: block; font: 700 11px var(--sj-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sj-muted); margin-bottom: 4px; }
+.doc-pn span::before { content: "← "; }
+.doc-pn .next { grid-column: 2; text-align: right; }
+.doc-pn .next span::before { content: ""; }
+.doc-pn .next span::after { content: " →"; }
+
+@media (max-width: 980px) {
+  .docs { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 0; }
+  .docs-nav { top: var(--sj-nav); z-index: 5; margin: 0 -20px; padding: 10px 20px; background: rgba(255, 255, 255, .96); border-bottom: 1px solid var(--sj-line); overflow-x: auto; scrollbar-width: none; }
+  .docs-nav::-webkit-scrollbar { display: none; }
+  .docs-nav p { display: none; }
+  .docs-nav ol { display: flex; gap: 6px; margin: 0; border: 0; white-space: nowrap; }
+  .docs-nav a { margin: 0; padding: 7px 14px; border: 1px solid var(--sj-line); border-radius: 999px; font-size: 13.5px; }
+  .docs-nav a::before { margin-right: 6px; }
+  .docs-nav a[aria-current] { background: var(--sj-mint); border-color: var(--sj-leaf); }
+  .docs-main { padding-top: 32px; }
+  .doc { scroll-margin-top: calc(var(--sj-nav) + 64px); }
+  .doc .xview { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .docs-page .phero { padding: calc(var(--sj-nav) + 28px) 0 32px; }
+  .doc-pn { grid-template-columns: minmax(0, 1fr); }
+  .doc-pn .next { grid-column: 1; }
+}
