@@ -19,6 +19,13 @@
     document.head.appendChild(cf);
   }
 
+  // The nav download button goes straight to the phone's own store; a laptop gets the install page with both.
+  var os = document.documentElement.dataset.os;
+  [].forEach.call(document.querySelectorAll('.sj-get'), function (a) {
+    var store = os === 'android' ? a.dataset.play : os === 'ios' ? a.dataset.ios : '';
+    if (store) { a.href = store; a.target = '_blank'; a.rel = 'noopener'; }
+  });
+
   // Sections that moved to another page: old links such as /#instal still arrive.
   var path = location.pathname.replace(/index\.html$/, '');
   var moved = {};

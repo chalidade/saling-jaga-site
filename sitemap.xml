@@ -170,15 +170,27 @@
   </url>
   <url>
     <loc>https://covatom.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/"/>
   </url>
   <url>
     <loc>https://covatom.com/id/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/blog/how-offline-messaging-apps-work/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/how-offline-messaging-apps-work/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/cara-kerja-aplikasi-chat-offline/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/id/blog/cara-kerja-aplikasi-chat-offline/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/how-offline-messaging-apps-work/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/cara-kerja-aplikasi-chat-offline/"/>
   </url>
   <url>
     <loc>https://covatom.com/id/blog/komunikasi-tanpa-sinyal-saat-bencana/</loc>

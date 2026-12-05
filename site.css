@@ -52,21 +52,37 @@ h1 em, h2 em, .u { font-family: var(--sj-serif); font-style: italic; font-weight
 .mt { margin-top: 18px; }
 
 /* home hero */
-.hero { padding: calc(var(--sj-nav) + 56px) 0 0; text-align: center; z-index: 1; --ry: 100%; }
+/* hero: the pitch and the stores on the left, the proof (a normal chat app failing, Covatom delivering) on the right */
+.hero { padding: calc(var(--sj-nav) + 28px) 0 0; z-index: 1; --rx: 76%; --ry: 100%; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+.hero-txt { padding: 12px 0 76px; }
 .kicker { display: inline-flex; gap: 10px; align-items: center; font-size: 13.5px; font-weight: 600; color: var(--fg2); background: var(--tint); border: 1px solid var(--hair); border-radius: 999px; padding: 5px 16px 5px 6px; }
 .kicker b { background: var(--sj-lime); color: var(--sj-night); border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 800; }
-.hero h1 { font-size: clamp(40px, 5.5vw, 72px); line-height: 1.04; letter-spacing: -.045em; margin: 26px auto 22px; max-width: 980px; text-wrap: balance; }
-.hero .lead { font-size: clamp(17px, 1.5vw, 19.5px); color: var(--fg2); max-width: 620px; margin: 0 auto; }
-.hero .actions { justify-content: center; margin-top: 32px; }
-/* store buttons: both on a laptop, only the matching one on a phone */
+.hero h1 { font-size: clamp(38px, 4.15vw, 60px); line-height: 1.05; letter-spacing: -.045em; margin: 22px 0 18px; text-wrap: balance; }
+.hero .lead { font-size: clamp(17px, 1.4vw, 19px); color: var(--fg2); max-width: 560px; }
+.hero .actions { margin-top: 28px; }
+.hero-facts { display: flex; gap: 28px; margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--hair); max-width: 560px; }
+.hero-facts div { flex: 1 1 0; min-width: 0; }
+.hero-facts dt { font-family: var(--sj-mono); font-weight: 700; font-size: 24px; letter-spacing: -.04em; line-height: 1; color: #fff; }
+.hero-facts dd { margin: 8px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--fg3); }
+.uses { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 22px; font-size: 12.5px; }
+.uses span { font-family: var(--sj-mono); font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--fg3); flex: 1 1 100%; margin-bottom: 2px; }
+.uses a { text-decoration: none; font-weight: 600; color: var(--fg2); border: 1px solid var(--hair); background: var(--tint); border-radius: 999px; padding: 4px 10px; transition: border-color .15s, color .15s; }
+.uses a:hover { color: #fff; border-color: rgba(125, 173, 255, .6); }
+/* store badges: both on a laptop, only the matching one on a phone */
+.store-badge { display: inline-flex; border-radius: 10px; transition: transform .15s, opacity .15s; }
+.store-badge:hover { opacity: .88; }
+.store-badge:active { transform: translateY(1px); }
+.store-badge img { display: block; height: 52px; width: auto; }
 [data-os="ios"] .cta-android, [data-os="android"] .cta-ios { display: none; }
 
-.stage { display: grid; grid-template-columns: minmax(0, 1fr) 300px minmax(0, 1fr); gap: 44px; align-items: center; max-width: 1080px; margin: 28px auto 0; padding-top: 44px; height: 500px; overflow: hidden; }
+.stage { position: relative; align-self: stretch; min-height: 640px; overflow: hidden; }
 .stage .vs { display: none; }
-.stage .v-bad { grid-area: 1 / 1; margin-bottom: 56px; }
-.stage .v-good { grid-area: 1 / 3; margin-bottom: 56px; }
-.heroph { grid-area: 1 / 2; align-self: start; width: 300px; border-radius: 46px; padding: 9px; background: #191c25; border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 0 0 1px #000, 0 0 110px rgba(22, 119, 255, .45); }
-.heroph img { width: 100%; border-radius: 37px; }
+.heroph { position: absolute; left: 50%; top: 8px; margin-left: -143px; width: 286px; border-radius: 44px; padding: 9px; background: #191c25; border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 0 0 1px #000, 0 0 110px rgba(22, 119, 255, .45); }
+.heroph img { width: 100%; border-radius: 35px; }
+.stage .vcard { position: absolute; width: 262px; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.stage .v-bad { left: 0; top: 176px; background: rgba(13, 18, 34, .86); box-shadow: 0 24px 60px -24px #000; }
+.stage .v-good { right: 0; top: 338px; }
 .vcard { border-radius: 22px; padding: 22px; text-align: left; border: 1px solid var(--hair); }
 .vcard .top { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 700; margin-bottom: 16px; }
 .vcard .top span { display: flex; align-items: center; gap: 6px; }
@@ -87,6 +103,16 @@ h1 em, h2 em, .u { font-family: var(--sj-serif); font-style: italic; font-weight
 .v-good .bub.me small { color: #bfcbe8; }
 .v-good .bub.sos { background: var(--sj-sos); color: #fff; }
 .v-good .bub.sos small { color: #ffd9d6; }
+@media (prefers-reduced-motion: no-preference) {
+  .stage .vcard { animation: vin .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .stage .v-bad { animation-delay: .35s; }
+  .stage .v-good { animation-delay: 1.15s; }
+  .stage .v-bad .bub small, .stage .v-good .bub.me small { animation: vfade .5s both; }
+  .stage .v-bad .bub small { animation-delay: .95s; }
+  .stage .v-good .bub.me small { animation-delay: 1.9s; }
+}
+@keyframes vin { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+@keyframes vfade { from { opacity: 0; } }
 .scrollcue { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 50%); display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 20px; border-radius: 999px; background: #fff; color: var(--sj-ink); font-size: 14.5px; font-weight: 700; text-decoration: none; white-space: nowrap; box-shadow: 0 14px 34px -12px rgba(9, 15, 33, .45), 0 0 0 1px var(--sj-line); }
 .scrollcue svg { width: 16px; height: 16px; transform: rotate(90deg); color: var(--sj-leaf); }
 
@@ -379,8 +405,10 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
 @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } .btn, .ledger .go { transition: none; } }
 
 @media (max-width: 1080px) {
-  .stage { grid-template-columns: minmax(0, 1fr) 260px minmax(0, 1fr); gap: 24px; }
-  .heroph { width: 260px; }
+  .hero-grid { gap: 28px; }
+  .heroph { width: 250px; margin-left: -125px; }
+  .stage .vcard { width: 232px; padding: 18px; }
+  .hero-facts { gap: 18px; }
   .ch { gap: 72px; }
   .two, .split, .seg, .devlead { gap: 48px; }
   .fgroup { gap: 48px; grid-template-columns: 270px 1fr; }
@@ -395,12 +423,21 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
   .fbody .actions .btn { flex: 1 1 40%; }
   .fbody .actions .btn-primary { flex: 1 1 100%; }
 
-  .hero { padding: calc(var(--sj-nav) + 28px) 0 0; }
+  .hero { padding: calc(var(--sj-nav) + 28px) 0 0; text-align: center; --rx: 50%; }
+  .hero-grid { display: block; }
+  .hero-txt { padding: 0; }
   .hero h1 { font-size: clamp(33px, 9.4vw, 46px); margin: 22px auto 18px; }
-  .stage { grid-template-columns: minmax(0, 1fr); gap: 10px; height: auto; max-width: none; margin: 40px -20px 0; padding: 0 20px; }
-  .stage .v-bad, .stage .v-good { grid-area: auto; margin: 0; }
+  .hero .lead, .hero-facts { margin-left: auto; margin-right: auto; }
+  .hero .actions, .uses { justify-content: center; }
+  .hero-facts { gap: 14px; margin-top: 26px; padding-top: 20px; }
+  .hero-facts dt { font-size: 21px; }
+  .hero-facts dd { font-size: 12.5px; }
+  .uses { display: none; }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; height: auto; min-height: 0; margin: 32px -20px 0; padding: 0 20px; }
+  .stage .vcard { position: static; width: auto; }
+  .stage .v-bad { order: 1; } .stage .vs { order: 2; } .stage .v-good { order: 3; } .stage .heroph { order: 4; }
   .stage .vs { display: block; font-family: var(--sj-mono); font-weight: 700; color: rgba(255, 255, 255, .45); font-size: 12px; letter-spacing: .1em; text-align: center; }
-  .heroph { grid-area: auto; width: 250px; justify-self: center; margin: 34px 0 -210px; }
+  .heroph { position: static; width: 250px; justify-self: center; margin: 34px 0 -210px; }
   .scrollcue { font-size: 13.5px; height: 44px; padding: 0 16px; max-width: calc(100vw - 32px); }
 
   .story { padding: 84px 0 24px; }
