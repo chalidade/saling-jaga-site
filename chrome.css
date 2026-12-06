@@ -15,8 +15,8 @@
 }
 @media (max-width: 960px) { :root { --sj-nav: 72px; } }
 
-.sj-skip { position: absolute; left: -999px; top: 8px; background: #fff; color: #090f21; padding: 8px 14px; border-radius: 8px; z-index: 100; }
-.sj-skip:focus { left: 8px; }
+.sj-skip { position: absolute; inset-inline-start: 8px; top: 8px; transform: translateY(-300%); background: #fff; color: #090f21; padding: 8px 14px; border-radius: 8px; z-index: 100; }
+.sj-skip:focus { transform: none; }
 
 /* The header takes no room: the pill floats over the top of each page, which leaves var(--sj-nav) free above its first block. */
 .sj-top { position: sticky; top: 0; z-index: 50; height: 0; font-family: var(--sj-sans); color: #fff; }
@@ -54,15 +54,6 @@
 .sj-foot .sj-brand { color: #fff; }
 .sj-foot-legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .1); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13.5px; color: rgba(255, 255, 255, .45); }
 
-/* Suggests the Indonesian page to id-locale browsers on English pages (site.js unhides it). */
-.sj-idbar { position: fixed; z-index: 60; left: 50%; bottom: 16px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 18px; border-radius: 999px; background: #0e1a33; border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .6); font-size: 14px; color: rgba(255, 255, 255, .8); }
-.sj-idbar[hidden] { display: none; }
-.sj-idbar a { color: var(--sj-lime); font-weight: 700; text-decoration: none; white-space: nowrap; }
-.sj-idbar a:hover { text-decoration: underline; }
-.sj-idbar button { display: flex; width: 32px; height: 32px; flex: none; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .08); color: #fff; cursor: pointer; }
-.sj-idbar button svg { width: 16px; height: 16px; }
-@media (max-width: 480px) { .sj-idbar span { display: none; } }
-
 @media (max-width: 1140px) { .sj-top-in { margin: 0 16px; } }
 @media (max-width: 1080px) { .sj-links a { padding: 8px 10px; } .sj-top-in { gap: 12px; } }
 @media (max-width: 960px) {
@@ -90,3 +81,9 @@
   .sj-foot-grid > div:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 380px) { .sj-top .sj-brand span { display: none; } }
+
+/* Arabic (dir="rtl"): an Arabic face behind the Latin one, no letter spacing (it breaks joined letters),
+   and arrows that point the way the page reads. */
+html[lang="ar"] { --sj-sans: "Plus Jakarta Sans", "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", system-ui, sans-serif; }
+html[lang="ar"] *, html[lang="ar"] *::before, html[lang="ar"] *::after { letter-spacing: normal !important; }
+[dir="rtl"] svg:has(use[href="#sj-i-arrow"]) { transform: scaleX(-1); }

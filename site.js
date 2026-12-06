@@ -40,16 +40,13 @@
   }
   if (moved[location.hash]) location.replace(moved[location.hash]);
 
-  // English pages offer Indonesian to id-locale browsers, once, until dismissed.
-  var bar = document.querySelector('.sj-idbar'), seen = null;
-  try { seen = localStorage.getItem('sj-idbar'); } catch (e) {}
-  if (bar && !seen && (navigator.languages || [navigator.language]).some(function (l) { return /^id\b/i.test(l || ''); })) {
-    bar.hidden = false;
-    bar.querySelector('button').addEventListener('click', function () {
-      bar.hidden = true;
-      try { localStorage.setItem('sj-idbar', '1'); } catch (e) {}
+  // A language picked in the switch is kept, so English pages stop following the browser's language
+  // (the redirect itself runs early, in the page head).
+  document.querySelectorAll('.sj-lang a[hreflang]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('sj-lang', a.getAttribute('hreflang')); } catch (e) {}
     });
-  }
+  });
 
   // Phone menu.
   var top = document.querySelector('.sj-top'), menu = document.querySelector('.sj-menu');

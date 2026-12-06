@@ -583,3 +583,25 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
 .dguide { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 14.5px; font-weight: 700; color: var(--accent); text-decoration: none; }
 .dguide svg { width: 16px; height: 16px; }
 .dguide:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Arabic (dir="rtl") mirrors of the rules above that name a side. */
+[dir="rtl"] h1 em, [dir="rtl"] h2 em, [dir="rtl"] .u { padding-left: 0; padding-right: .05em; }
+[dir="rtl"] .vcard, [dir="rtl"] .radios, [dir="rtl"] .tbl th, [dir="rtl"] .tbl td { text-align: right; }
+[dir="rtl"] .tbl th, [dir="rtl"] .tbl td { padding: 16px 0 16px 24px; }
+[dir="rtl"] .stage .v-bad { left: auto; right: 0; }
+[dir="rtl"] .stage .v-good { right: auto; left: 0; }
+[dir="rtl"] .v-bad .bub, [dir="rtl"] .v-good .bub.me { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .ledger .go { right: auto; left: 0; }
+[dir="rtl"] .ledger > a:hover .go { transform: translateX(-4px); }
+[dir="rtl"] .fstrip:hover svg { transform: scaleX(-1) translateX(4px); }
+[dir="rtl"] .swatches > span { margin-right: 0; margin-left: 6px; }
+[dir="rtl"] .spin { left: auto; right: 14px; }
+[dir="rtl"] .scrollcue svg:has(use) { transform: rotate(90deg); }
+@media (max-width: 960px) {
+  [dir="rtl"] .center { text-align: right; }
+  [dir="rtl"] .chapters::before { left: auto; right: 6px; }
+  [dir="rtl"] .ch::before { left: auto; right: 6px; transform: translate(50%, -50%); }
+  [dir="rtl"] .ledger > a { padding-right: 0; padding-left: 30px; }
+  [dir="rtl"] .faq details p { padding-left: 0; }
+  [dir="rtl"] .chips { margin-right: 0; padding-right: 0; margin-left: -20px; padding-left: 20px; }
+}
