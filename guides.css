@@ -1,0 +1,80 @@
+/* Feature guides (/guides/, /id/panduan/): the docs layout from proton.css with a grouped sidebar,
+   an overview of cards, and each guide as steps beside a sticky vertical film. */
+.guides .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.guides .docs { grid-template-columns: 232px minmax(0, 1fr); }
+.guides .pfacts { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 880px; }
+
+/* sidebar: the overview, then groups of guides */
+.guides .docs-nav { max-height: calc(100vh - var(--sj-nav) - 40px); overflow-y: auto; scrollbar-width: thin; padding-right: 6px; }
+.guides .docs-nav ol ol { border-left: 0; margin: 2px 0 10px; }
+.guides .docs-nav a::before { content: none; }
+.guides .docs-nav a { padding: 6px 12px 6px 14px; font-size: 14px; }
+.guides .docs-nav .g-grp > p { margin: 14px 0 2px 14px; font-family: var(--sj-mono); font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sj-muted); }
+.guides .docs-nav a.g-dim { opacity: .35; }
+
+/* overview */
+.g-search { display: flex; align-items: center; gap: 10px; max-width: 520px; margin: 0 0 8px; padding: 0 16px; height: 52px; border: 1px solid var(--sj-line); border-radius: 14px; background: #fff; }
+.g-search:focus-within { border-color: var(--sj-leaf); box-shadow: 0 0 0 3px rgba(22, 119, 255, .15); }
+.g-search svg { width: 20px; height: 20px; color: var(--sj-muted); flex: none; }
+.g-search input { flex: 1; border: 0; outline: 0; font: 500 16px var(--sj-sans); color: var(--sj-ink); background: none; }
+.g-none { color: var(--sj-muted); margin-top: 24px; }
+.g-gh { display: flex; align-items: center; gap: 10px; margin: 40px 0 14px; font-size: 19px; }
+.g-gh svg { width: 22px; height: 22px; color: var(--sj-leaf); }
+.g-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.g-card { display: flex; gap: 14px; align-items: center; padding: 12px; border: 1px solid var(--sj-line); border-radius: 16px; background: #fff; color: var(--sj-ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+.g-card:hover { border-color: var(--sj-leaf); transform: translateY(-1px); }
+.g-card[hidden] { display: none; }
+.g-thumb { flex: none; width: 54px; height: 72px; border-radius: 10px; overflow: hidden; background: var(--sj-mint); display: grid; place-items: center; }
+.g-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.g-ic svg { width: 26px; height: 26px; color: var(--sj-leaf); }
+.g-txt { display: grid; gap: 2px; min-width: 0; }
+.g-txt small { font: 700 10.5px var(--sj-mono); color: var(--sj-muted); letter-spacing: .08em; }
+.g-txt b { font-size: 15.5px; line-height: 1.25; }
+.g-txt span { font-size: 13.5px; color: var(--sj-body); line-height: 1.35; }
+
+/* one guide */
+.g-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+.g-side { position: sticky; top: calc(var(--sj-nav) + 24px); }
+.g-film { margin: 0; }
+.g-film video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 26px; background: var(--sj-night); box-shadow: 0 0 0 6px var(--sj-night), 0 24px 60px rgba(9, 15, 33, .28); }
+.g-film figcaption { margin-top: 18px; font-size: 13px; color: var(--sj-muted); line-height: 1.45; text-align: center; }
+.g-soon { aspect-ratio: 9 / 16; border-radius: 26px; background: var(--sj-mint); display: grid; place-items: center; text-align: center; color: var(--sj-green); font-weight: 700; }
+.g-soon svg { width: 40px; height: 40px; display: block; margin: 0 auto 10px; }
+.g-main h3 { font-size: 20px; margin: 40px 0 16px; }
+.g-main > h3:first-child { margin-top: 0; }
+.g-steps { list-style: none; margin: 0; padding: 0; counter-reset: s; display: grid; gap: 12px; }
+.g-steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr) 76px; gap: 16px; align-items: start; padding: 18px; border: 1px solid var(--sj-line); border-radius: 18px; background: #fff; }
+.g-steps li::before { content: counter(s); width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--sj-leaf); color: #fff; font: 700 15px var(--sj-mono); }
+.g-steps h4 { margin: 4px 0 6px; font-size: 17px; }
+.g-steps p { margin: 0; color: var(--sj-body); font-size: 15.5px; line-height: 1.55; }
+.g-steps img { width: 76px; height: auto; border-radius: 10px; border: 1px solid var(--sj-line); }
+.g-tip { margin-top: 20px; padding: 18px 20px; border-radius: 16px; background: #fff7e6; border: 1px solid #ffe1a6; }
+.g-tip b { display: block; color: #7a4b00; }
+.g-tip p { margin: 6px 0 0; color: #5c4210; font-size: 15.5px; }
+.g-main .ticks { margin-top: 0; }
+.g-main .ticks { gap: 10px; font-size: 15.5px; }
+.g-main .ticks li { display: block; font-weight: 500; line-height: 1.55; color: var(--sj-body); }
+.g-main .faq summary { padding: 16px 0; }
+.g-rel { display: flex; flex-wrap: wrap; gap: 8px; }
+.g-rel a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--sj-line); border-radius: 999px; color: var(--sj-ink); font-weight: 600; font-size: 14.5px; text-decoration: none; background: #fff; }
+.g-rel a:hover { border-color: var(--sj-leaf); }
+.g-rel svg { width: 18px; height: 18px; color: var(--sj-leaf); }
+
+@media (max-width: 1100px) {
+  .g-grid { grid-template-columns: minmax(0, 1fr) 240px; gap: 32px; }
+}
+@media (max-width: 980px) {
+  .guides .docs { grid-template-columns: minmax(0, 1fr); }
+  .guides .docs-nav { max-height: none; overflow-y: visible; }
+  .guides .docs-nav ol, .guides .docs-nav ol ol { display: flex; gap: 6px; margin: 0; }
+  .guides .docs-nav .g-grp { display: contents; }
+  .guides .docs-nav .g-grp > p { display: none; }
+  .guides .pfacts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+  .g-grid { grid-template-columns: minmax(0, 1fr); }
+  .g-side { position: static; order: -1; max-width: 260px; margin: 0 auto 8px; width: 100%; }
+}
+@media (max-width: 560px) {
+  .g-steps li { grid-template-columns: 36px minmax(0, 1fr); padding: 16px; }
+  .g-steps img { display: none; }
+  .g-cards { grid-template-columns: minmax(0, 1fr); }
+}
