@@ -397,6 +397,36 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
 .fstrip small { display: block; color: var(--sj-muted); font-size: 14px; margin-top: 6px; }
 .fstrip svg { width: 22px; height: 22px; color: var(--sj-green); flex: none; transition: transform .15s; }
 
+/* team: founders and the open co-founder seat, three across so all fit one screen */
+#pendiri.sec { padding: 80px 0 88px; }
+#pendiri .head { margin-bottom: 32px; }
+.team { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.tcard { background: #fff; border: 1px solid var(--sj-line); border-radius: 22px; padding: 12px; display: flex; flex-direction: column; }
+.tphoto { position: relative; aspect-ratio: 5 / 4; border-radius: 14px; overflow: hidden; background: var(--sj-soft); }
+.tphoto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
+.tbody { padding: 18px 10px 8px; display: flex; flex-direction: column; flex: 1; }
+.tbody h3 { font-size: 24px; letter-spacing: -.03em; margin-top: 10px; }
+.trole { font-family: var(--sj-mono); font-size: 12px; font-weight: 700; letter-spacing: .03em; color: var(--sj-leaf); margin-top: 6px; }
+.tbio { color: var(--sj-body); font-size: 15px; line-height: 1.55; margin-top: 10px; flex: 1; }
+.tlink { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 700; font-size: 14.5px; color: var(--sj-green); text-decoration: none; align-self: flex-start; }
+.tlink svg { width: 16px; height: 16px; }
+.tcard.open { background: transparent; border: 1.5px dashed #b9c3d8; }
+.tcard.open .tphoto img { object-position: 50% 0; }
+.ttag { position: absolute; inset-inline-start: 12px; bottom: 12px; background: var(--sj-lime); color: #090f21; font-family: var(--sj-mono); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; }
+.tcard.open .btn svg { width: 18px; height: 18px; flex: none; }
+.tcard.open .btn { margin-top: 14px; height: 44px; padding: 0 16px; font-size: 14.5px; align-self: flex-start; }
+[dir="rtl"] #pendiri .eyebrow, [dir="rtl"] .trole, [dir="rtl"] .ttag { letter-spacing: 0; font-family: var(--sj-sans); }
+@media (max-width: 960px) {
+  #pendiri.sec { padding: 56px 0; }
+  .team { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tcard { flex-direction: row; gap: 14px; align-items: flex-start; padding: 10px; }
+  .tphoto { flex: none; width: 112px; aspect-ratio: 4 / 5; border-radius: 12px; }
+  .tbody { padding: 4px 4px 4px 0; }
+  .tbody h3 { font-size: 20px; margin-top: 6px; }
+  .tbio { font-size: 14px; }
+  .ttag { display: none; }
+}
+
 /* after the blocks above, so an eyebrow keeps its own colour and size inside them */
 .wrap p.eyebrow { color: var(--accent); font-size: 12px; margin: 0; }
 
