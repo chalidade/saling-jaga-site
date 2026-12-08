@@ -14,7 +14,10 @@ const subtle = globalThis.crypto.subtle;
 export const DOMAIN = "covatom.com";
 export const LINK_HOST = "saling-jaga.com";
 export const USERNAME_API = "https://covatom-username.chalidade.workers.dev/api/username";
-export const RELAYS = ["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://offchain.pub"];
+export const RELAYS = [
+  "wss://nos.lol", "wss://relay.primal.net", "wss://offchain.pub",
+  "wss://nostr.mom", "wss://relay.snort.social", "wss://nostr.bitcoiner.social",
+];
 export const KIND = 1059;
 export const BACKLOG_SECONDS = 7 * 24 * 3600;
 /** Bytes of UTF-8 text one message carries (Dm.BLE_TEXT). */
