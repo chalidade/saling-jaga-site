@@ -7,6 +7,14 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>LoRa mesh untuk komunikasi darurat, penjelasan tanpa istilah ribet</title>
+    <link>https://covatom.com/id/blog/lora-mesh-untuk-komunikasi-darurat/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/lora-mesh-untuk-komunikasi-darurat/</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Radio LoRa bisa mengirim pesan pendek sejauh berkilo-kilometer dengan baterai kecil dan tanpa tower. Apa itu LoRa, bagaimana mesh Meshtastic bekerja, dan perannya di samping HP saat bencana.</description>
+    <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Cara tetap terhubung saat naik gunung tanpa sinyal</title>
     <link>https://covatom.com/id/blog/naik-gunung-tanpa-sinyal/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/naik-gunung-tanpa-sinyal/</guid>

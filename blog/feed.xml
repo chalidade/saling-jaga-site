@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>LoRa mesh for emergency communication, a plain-English guide</title>
+    <link>https://covatom.com/blog/lora-mesh-for-emergency-communication/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/lora-mesh-for-emergency-communication/</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
+    <description>LoRa radios send short messages over kilometres on tiny batteries with no towers. What LoRa is, how Meshtastic meshes work, and where it fits next to phones in a disaster.</description>
+    <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>How to stay in touch on a hike with no cell service</title>
     <link>https://covatom.com/blog/hiking-without-cell-service/</link>
     <guid isPermaLink="true">https://covatom.com/blog/hiking-without-cell-service/</guid>
