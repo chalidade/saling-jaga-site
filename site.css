@@ -156,7 +156,7 @@ h1 em, h2 em, .u { font-family: var(--sj-serif); font-style: italic; font-weight
 .band .zero { font-family: var(--sj-mono); font-weight: 700; font-size: clamp(84px, 12vw, 156px); line-height: 1; letter-spacing: -.07em; color: var(--sj-lime); }
 .band h2 { font-size: clamp(30px, 4.2vw, 52px); letter-spacing: -.04em; line-height: 1.08; max-width: 820px; margin: 22px auto 0; text-wrap: balance; }
 .band > .wrap > p { color: var(--fg2); font-size: 18.5px; max-width: 640px; margin: 20px auto 0; text-wrap: balance; }
-.radios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; margin-top: 72px; text-align: left; }
+.radios { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 36px; margin-top: 72px; text-align: left; }
 .radios > div { padding: 22px 0 0; border-top: 1px solid rgba(255, 255, 255, .85); }
 .radios .n { font-family: var(--sj-mono); font-size: 12.5px; color: var(--sj-lime); font-weight: 700; letter-spacing: .08em; }
 .radios h3 { font-size: 21px; margin: 40px 0 8px; letter-spacing: -.025em; }
@@ -443,6 +443,7 @@ label.check input { width: 18px; height: 18px; margin-top: 3px; accent-color: va
   .two, .split, .seg, .devlead { gap: 48px; }
   .fgroup { gap: 48px; grid-template-columns: 270px 1fr; }
   .fcard { gap: 36px; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); }
+  .radios { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
 }
 
 /* phones and small tablets: one calm column, nothing wider than the screen */

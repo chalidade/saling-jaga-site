@@ -1,0 +1,97 @@
+# Covatom
+
+> Covatom keeps people in touch when the signal is gone. Nearby phones connect directly with no internet, credit or cell tower; far contacts are reached over Nostr, end-to-end encrypted. Free.
+
+In an earthquake, on a mountain or in a packed crowd, Covatom connects your phone directly to the phones around it, with no internet, no credit and no cell tower. When there is internet, it also reaches family far away over Nostr, end-to-end encrypted.
+
+Nearby, phones connect directly with Wi‑Fi Direct, Bluetooth passed from phone to phone, bridge phones, post Wi‑Fi and LoRa, with no internet, SIM card or cell tower. Far away, the same app reaches contacts and groups over the internet through open Nostr relays, end-to-end encrypted, with no account, no phone number and no server run by Covatom. A nearby Covatom phone with internet can carry far messages for a phone without it.
+
+Platforms: Android (Google Play, APK), iPhone (App Store), and laptops or phones without the app through a browser.
+Languages: English, Indonesian and Arabic.
+
+## Features
+
+### Talking and news
+- Walkie-talkie: Hold the green button to talk to the whole group. Release, and everyone hears it.
+- Group chat and private messages: To everyone, or just the two of you.
+- One-to-one calls: Tap the phone icon at the top for a continuous two-way call.
+- Voice messages: Record up to 1 minute when the walkie-talkie is busy.
+- Photos and video: Send a photo or a short video clip to the group.
+- Announcements: Important news shows as a card above the chat.
+- Chat history: Chats remain after the app is closed, stored on that phone only.
+- File sharing: PDFs and documents up to 8 MB.
+
+### Far away, over the internet
+- Far contacts: Add someone by @username, QR code or link. Private messages reach them over the internet, end-to-end encrypted, and a safety code proves it is really them.
+- Far groups: Groups of contacts near and far, sealed with a group key that only members hold. A phone can be in many.
+- Walkie-talkie over the internet: Hold the mic in a far contact's chat and they hear you a second or three later, like a radio.
+- Voice notes and photos: Up to 1 minute of voice, or a photo with its location and camera details removed before it leaves your phone.
+- SOS to far contacts: Your SOS also reaches the far contacts you picked, with your location and a Google Maps link.
+- Delivered and read: Ticks like in WhatsApp: delivered, read, or “Read by all” in a group. Read receipts can be switched off.
+- Carried by a phone nearby: No internet on your phone? A Covatom phone near you that has it carries your far messages over Bluetooth.
+
+### Emergency
+- SOS: Press SOS, then Send SOS. An alarm sounds on every phone in the group, with the sender's distance, direction and remaining battery.
+- SOS from the volume button: Press a volume button 5 times within 3 seconds while the app is open. A 5-second countdown lets you cancel.
+- SMS to an emergency contact: If a number is saved, an SMS is prepared along with the SOS. It is sent if there is still signal.
+- Emergency menu: Six large buttons: SOS, My status, Siren and torch, Guides, Map and Medical card.
+- My status: Safe, Need help or Injured. Every member knows at once.
+- Siren and torch: A loud siren and a light flashing the SOS code so you are easy to find.
+- Medical card: Blood type, allergies and medication. If you allow it, a summary is sent with your SOS.
+- SOS from earbuds: Tap play/pause on your Bluetooth earbuds three times quickly to start the SOS countdown. Android, with a screen to test it first.
+
+### Direction and location
+- Compass: Direction and distance to each member, plus a large arrow to whoever is sending an SOS.
+- Meeting point: Mark a place to gather. Every phone knows its direction and distance.
+- Offline maps: Download the map around you (about 3 km) while you have internet, then open it any time.
+- Find family: Spread the name and description of a missing person to every phone, including other groups.
+- Watch family: Family phones and Bluetooth tags, bands or earbuds in one list. An alarm when one goes past 5 to 30 m, when each was last seen, and an arrow that points to it. Android.
+- Lost mode: Ask the phones around to look for a lost tag or device. Phones that hear it answer with their location, with no names.
+
+### Groups and posts
+- Roll call / headcount: Everyone answers Safe, Need help or Injured. Those who have not answered are visible.
+- Group info: Status, battery and last location of each member in one list.
+- Senior mode: A screen with large buttons: SOS, I'm safe and Hold to talk.
+- Laptop and iPhone through a browser: Devices without the app join the group through a browser. How.
+- Bridge: A phone in the middle passes messages on to those further away. Free for everyone, still experimental.
+- LoRa gateway and antenna aiming: For posts that have a Meshtastic LoRa device or a long-range Wi‑Fi antenna.
+
+### Preparation
+- Disaster and first-aid guides: Earthquake, flood, landslide, blackout, CPR and burns. Readable with no internet.
+- Readiness checklist: Reminders for the permissions and settings to prepare, until everything is done.
+- Battery saver mode: Location updates less often and the screen dims. Chat and SOS keep working.
+- Automatic reconnect: A phone that went out of range rejoins the group by itself.
+- Indonesian, English and Arabic: Follows the phone's language, and can be changed in Profile.
+
+## How it works
+
+- Wi‑Fi Direct (50–100 m): The fast path for voice, photos, video and chat within a group.
+- Bluetooth (Phone to phone): Works with no Wi‑Fi. SOS and short messages are passed from phone to phone.
+- Bridge phone (+1 phone): A phone in the middle links two groups that cannot reach each other.
+- Post Wi‑Fi (1–3 km): A building's Wi‑Fi or a long-range antenna unites a whole shelter area.
+- LoRa (km+): Low-power radio devices carry SOS and short messages between groups.
+- Internet (Nostr) (Worldwide): With internet, messages to far contacts go through open Nostr relays, sealed end to end. A nearby phone with internet can carry them for one without.
+
+## Pages
+
+- [Home](https://covatom.com/)
+- [Features](https://covatom.com/features/)
+- [How it works](https://covatom.com/how-it-works/)
+- [Who it's for](https://covatom.com/who-its-for/)
+- [Install](https://covatom.com/install/)
+- [FAQ](https://covatom.com/faq/)
+- [Guides](https://covatom.com/guides/)
+- [About](https://covatom.com/about/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.saling_jaga.app)
+- [App Store](https://apps.apple.com/us/app/covatom-offline-communication/id6838976163)
+
+## Blog
+
+- [Why your phone stops working in huge crowds, and how to stay together](https://covatom.com/blog/stay-together-in-huge-crowds/): Full bars and nothing sends. Why networks jam at festivals, stadiums and pilgrimages, and how to keep your group together without depending on signal.
+- [Not just offline: how Covatom reaches family in another city over Nostr](https://covatom.com/blog/message-family-far-away-over-nostr/): Covatom is known for working with no signal. It also reaches people far away over the internet, through Nostr, with no phone number, no account and no server of ours.
+- [How to keep track of kids and elderly parents in a crowd, with no signal](https://covatom.com/blog/keep-track-of-kids-and-elderly-in-a-crowd/): A distance alarm, a last-seen history, an arrow that points the way and an SOS from earbuds. How Watch family in Covatom keeps a family together in crowds.
+- [How to make a family emergency communication plan that works without signal](https://covatom.com/blog/family-emergency-communication-plan/): Most family plans quietly assume the phones will work. A simple plan, with a checklist, for finding each other when calls and the internet are both down.
+- [LoRa mesh for emergency communication, a plain-English guide](https://covatom.com/blog/lora-mesh-for-emergency-communication/): LoRa radios send short messages over kilometres on tiny batteries with no towers. What LoRa is, how Meshtastic meshes work, and where it fits next to phones in a disaster.
+- [How to stay in touch on a hike with no cell service](https://covatom.com/blog/hiking-without-cell-service/): The best trails rarely have coverage. How a hiking group can keep track of each other, share an SOS and regroup at the right spot without a single bar.
+- [How offline messaging apps work, explained simply](https://covatom.com/blog/how-offline-messaging-apps-work/): Chatting with no internet sounds like a trick, but it is just radios your phone already has. How Wi-Fi Direct, Bluetooth and mesh networks connect phones, and the honest limits.
+- [How to communicate when there is no cell signal after a disaster](https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/): Towers fail right when everyone needs them. What still works with zero bars, what to do in the first hour, and the ten minutes of setup that make the difference.
