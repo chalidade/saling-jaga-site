@@ -62,6 +62,21 @@
     });
   }
 
+  // The 3D device models (devices.js + three.js, ~200 KB and heavy on the CPU) load only when a model
+  // comes near the screen, so they never hold up the first paint or the hero.
+  var models = document.querySelectorAll('.dev3d');
+  if (models.length) {
+    var loaded = false, load = function () { if (!loaded) { loaded = true; import('/devices.js'); } };
+    if ('IntersectionObserver' in window) {
+      var mo = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { mo.disconnect(); load(); }
+      }, { rootMargin: '600px 0px' });
+      models.forEach(function (el) { mo.observe(el); });
+    } else {
+      load();
+    }
+  }
+
   // Sections fade in as they scroll into view.
   var rv = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
