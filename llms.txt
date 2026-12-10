@@ -87,6 +87,7 @@ Languages: English, Indonesian and Arabic.
 
 ## Blog
 
+- [How to stay in touch during a long power outage](https://covatom.com/blog/communication-during-a-power-outage/): When the power is out for hours or days, home internet and then cell towers go down too. How to keep your phone alive and stay connected with your neighbours.
 - [Why your phone stops working in huge crowds, and how to stay together](https://covatom.com/blog/stay-together-in-huge-crowds/): Full bars and nothing sends. Why networks jam at festivals, stadiums and pilgrimages, and how to keep your group together without depending on signal.
 - [Not just offline: how Covatom reaches family in another city over Nostr](https://covatom.com/blog/message-family-far-away-over-nostr/): Covatom is known for working with no signal. It also reaches people far away over the internet, through Nostr, with no phone number, no account and no server of ours.
 - [How to keep track of kids and elderly parents in a crowd, with no signal](https://covatom.com/blog/keep-track-of-kids-and-elderly-in-a-crowd/): A distance alarm, a last-seen history, an arrow that points the way and an SOS from earbuds. How Watch family in Covatom keeps a family together in crowds.
