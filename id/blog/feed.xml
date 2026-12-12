@@ -7,12 +7,68 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>Walkie-talkie lewat udara atau lewat internet: kapan pakai yang mana</title>
+    <link>https://covatom.com/id/blog/walkie-talkie-lewat-udara-atau-internet/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/walkie-talkie-lewat-udara-atau-internet/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Walkie-talkie di Covatom bisa jalan dua cara: langsung antar HP tanpa jaringan, atau lewat internet ke orang yang jauh. Cara kerjanya, kuotanya, dan kapan memilih yang mana.</description>
+    <enclosure url="https://covatom.com/blog-img/walkie-modes.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Satu HP di pengungsian punya internet: begini dia membawa pesan semua orang</title>
+    <link>https://covatom.com/id/blog/satu-hp-punya-internet-di-pengungsian/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/satu-hp-punya-internet-di-pengungsian/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Setelah bencana, sering cuma satu dua HP di pengungsian yang masih dapat internet. Begini Covatom membuat HP itu meneruskan pesan singkat semua orang ke keluarga jauh, dalam keadaan terkunci.</description>
+    <enclosure url="https://covatom.com/blog-img/internet-bridge.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Persiapan menghadapi gempa bumi: yang dilakukan sebelum, saat, dan sesudah</title>
+    <link>https://covatom.com/id/blog/persiapan-menghadapi-gempa-bumi/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/persiapan-menghadapi-gempa-bumi/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Daftar periksa gempa untuk keluarga: apa yang disiapkan di rumah, apa yang dilakukan di detik-detik pertama guncangan, dan cara saling menemukan setelahnya saat jaringan lumpuh.</description>
+    <enclosure url="https://covatom.com/blog-img/earthquake.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Cara tetap terhubung saat listrik padam lama</title>
     <link>https://covatom.com/id/blog/komunikasi-saat-mati-listrik/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/komunikasi-saat-mati-listrik/</guid>
     <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
     <description>Kalau listrik padam berjam-jam atau berhari-hari, WiFi rumah lalu tower seluler ikut mati. Cara menjaga baterai HP dan tetap terhubung dengan tetangga.</description>
     <enclosure url="https://covatom.com/blog-img/blackout.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Cara kirim SOS ke keluarga di kota lain, lengkap dengan link peta</title>
+    <link>https://covatom.com/id/blog/kirim-sos-ke-keluarga-di-kota-lain/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/kirim-sos-ke-keluarga-di-kota-lain/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>SOS harus sampai ke orang dekat yang bisa datang, dan ke keluarga jauh yang perlu tahu. Begini Covatom mengirim satu SOS ke dua arah, dengan lokasi dan link Google Maps.</description>
+    <enclosure url="https://covatom.com/blog-img/far-sos.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Chat tanpa nomor HP: siapa yang terlindungi, dan bagaimana caranya</title>
+    <link>https://covatom.com/id/blog/chat-tanpa-nomor-hp/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/chat-tanpa-nomor-hp/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Kebanyakan aplikasi chat dibangun di atas nomor HP. Kenapa itu bisa berisiko bagi jurnalis, relawan, aktivis, dan keluarga, dan bagaimana Covatom bekerja tanpanya.</description>
+    <enclosure url="https://covatom.com/blog-img/no-phone-number.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Centang dua dan tanda dibaca: apa artinya, dan kapan sebaiknya dimatikan</title>
+    <link>https://covatom.com/id/blog/centang-dua-dan-tanda-dibaca/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/centang-dua-dan-tanda-dibaca/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Centang biru kelihatannya sepele, padahal memberi tahu orang kapan kamu melihat HP. Arti tiap centang di Covatom, dan kapan tanda dibaca sebaiknya dimatikan.</description>
+    <enclosure url="https://covatom.com/blog-img/read-receipts.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Apa itu Nostr? Penjelasan sederhana untuk yang cuma ingin bisa menghubungi keluarga</title>
+    <link>https://covatom.com/id/blog/apa-itu-nostr/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/apa-itu-nostr/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Nostr adalah jaringan terbuka berisi banyak relay yang meneruskan pesan. Apa artinya, kenapa tidak ada pemiliknya, dan kenapa Covatom memakainya.</description>
+    <enclosure url="https://covatom.com/blog-img/nostr-explained.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Kenapa HP tidak bisa dipakai di tengah keramaian, dan cara agar rombongan tidak terpisah</title>
