@@ -87,6 +87,7 @@ Languages: English, Indonesian and Arabic.
 
 ## Blog
 
+- [Umrah mode in Covatom: keeping a pilgrim group together without signal](https://covatom.com/blog/umrah-mode-for-group-leaders-and-pilgrims/): One app, two screens. The group leader sees every pilgrim and talks to all of them at once; pilgrims get three big buttons. It all runs phone to phone, with no roaming.
 - [What is Nostr? A plain-language guide for people who just want to reach their family](https://covatom.com/blog/what-is-nostr/): Nostr is an open network of relays that pass messages along. What that means, why it has no owner, and why an emergency app like Covatom uses it.
 - [Walkie-talkie over the air or over the internet: when to use which](https://covatom.com/blog/walkie-talkie-over-the-air-vs-over-the-internet/): Covatom's walkie-talkie works two ways: phone to phone with no network, or over the internet to someone far away. How each works, what it costs, and which to pick.
 - [How to send an SOS to family in another city, with a map link](https://covatom.com/blog/send-sos-to-family-in-another-city/): An SOS should reach the people nearby who can come, and the family far away who need to know. How Covatom sends one SOS both ways, with your location and a Google Maps link.
