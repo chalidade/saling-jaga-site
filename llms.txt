@@ -87,6 +87,8 @@ Languages: English, Indonesian and Arabic.
 
 ## Blog
 
+- [How to find missing family after a disaster or in a crowd, without waiting for signal](https://covatom.com/blog/find-missing-family-after-a-disaster/): Find family in Covatom makes a missing-person card that travels phone to phone, across groups and bridges, and over the internet to family far away, until someone marks the person found.
+- [Turn a cheap Bluetooth tag into a panic button that works with the screen off](https://covatom.com/blog/bluetooth-tag-panic-button-with-screen-off/): The little key-finder tag on your keyring can be an emergency button. Press twice to send your location, three times for SOS, even with the phone locked in a pocket.
 - [Umrah mode in Covatom: keeping a pilgrim group together without signal](https://covatom.com/blog/umrah-mode-for-group-leaders-and-pilgrims/): One app, two screens. The group leader sees every pilgrim and talks to all of them at once; pilgrims get three big buttons. It all runs phone to phone, with no roaming.
 - [What is Nostr? A plain-language guide for people who just want to reach their family](https://covatom.com/blog/what-is-nostr/): Nostr is an open network of relays that pass messages along. What that means, why it has no owner, and why an emergency app like Covatom uses it.
 - [Walkie-talkie over the air or over the internet: when to use which](https://covatom.com/blog/walkie-talkie-over-the-air-vs-over-the-internet/): Covatom's walkie-talkie works two ways: phone to phone with no network, or over the internet to someone far away. How each works, what it costs, and which to pick.
