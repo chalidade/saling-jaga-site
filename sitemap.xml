@@ -331,6 +331,24 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/"/>
   </url>
   <url>
+    <loc>https://covatom.com/id/blog/wifi-aware-wifi-direct-bluetooth-bedanya/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/wifi-aware-vs-wifi-direct-vs-bluetooth/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/wifi-aware-wifi-direct-bluetooth-bedanya/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/blog/wifi-aware-vs-wifi-direct-vs-bluetooth/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/wifi-aware-vs-wifi-direct-vs-bluetooth/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/wifi-aware-wifi-direct-bluetooth-bedanya/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/blog/getting-started-with-covatom-simple-chat/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/getting-started-with-covatom-simple-chat/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/cara-mulai-pakai-covatom-chat-sederhana/"/>
+  </url>
+  <url>
     <loc>https://covatom.com/blog/find-missing-family-after-a-disaster/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/find-missing-family-after-a-disaster/"/>
@@ -341,6 +359,12 @@
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/find-missing-family-after-a-disaster/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/cari-anggota-keluarga-yang-hilang-saat-bencana/"/>
+  </url>
+  <url>
+    <loc>https://covatom.com/id/blog/cara-mulai-pakai-covatom-chat-sederhana/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://covatom.com/blog/getting-started-with-covatom-simple-chat/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://covatom.com/id/blog/cara-mulai-pakai-covatom-chat-sederhana/"/>
   </url>
   <url>
     <loc>https://covatom.com/id/blog/tombol-darurat-tag-bluetooth-saat-layar-mati/</loc>

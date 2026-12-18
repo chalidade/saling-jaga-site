@@ -4,12 +4,23 @@
 
 In an earthquake, on a mountain or in a packed crowd, Covatom connects your phone directly to the phones around it, with no internet, no credit and no cell tower. When there is internet, it also reaches family far away over Nostr, end-to-end encrypted.
 
-Nearby, phones connect directly with Wi‑Fi Direct, Bluetooth passed from phone to phone, bridge phones, post Wi‑Fi and LoRa, with no internet, SIM card or cell tower. Far away, the same app reaches contacts and groups over the internet through open Nostr relays, end-to-end encrypted, with no account, no phone number and no server run by Covatom. A nearby Covatom phone with internet can carry far messages for a phone without it.
+Nearby, phones connect directly with no internet, SIM card or cell tower: Wi‑Fi Aware first (on Android phones that have it, with no pop-up), then Wi‑Fi Direct, about 50–100 m per link, and Bluetooth passed from phone to phone, which carries chat and SOS over hundreds of metres through other phones with the app; bridge phones, post Wi‑Fi and LoRa reach further. The app picks the path by itself. Far away, the same app reaches contacts and groups over the internet through open Nostr relays, end-to-end encrypted, with no account, no phone number and no server run by Covatom. A nearby Covatom phone with internet can carry far messages for a phone without it.
 
 Platforms: Android (Google Play, APK), iPhone (App Store), and laptops or phones without the app through a browser.
 Languages: English, Indonesian and Arabic.
+App size: about 1 MB. No account, no phone number, no ads, no trackers.
+Getting started: a new phone opens in Simple chat (Chat, SOS and Contacts tabs); six other modes (All features, Older people, Umrah and Hajj, Volunteers, Hiking, Field workers) are picked on one screen and can be changed in Profile. An SOS is sent by holding the red SOS button for 3 seconds.
 
 ## Features
+
+### Simple to start, deeper when you need it
+- Simple chat, the default: Three tabs: Chat, SOS and Contacts. Chats and groups work like any messenger, and keep working with no signal.
+- Seven modes on one screen: Simple chat, All features, Older people, Umrah and Hajj, Volunteers, Hiking and Field workers. Team modes add a role, such as guide or pilgrim, leader or member.
+- App tour: Up to five short steps light up one button at a time. Skip it, or play it again from Profile → App tour. Android.
+- Cova, a practice contact: Send Cova a message, try a practice SOS that alerts no one, and learn how to invite family. Cova lives only on your phone. Android.
+- Set up in one tap: One Set it all up button asks for each permission in turn, including staying active with the screen off, so an SOS still comes in from your pocket.
+- Contacts backup: Keep contacts, groups and who you blocked in one password-locked file. Restore it after a reinstall or on a new phone. There is no server: only you hold the file.
+- Xiaomi watch, experimental: An early app for the Xiaomi Watch S4 with SOS, messages and Find my phone from the wrist. Still in testing, not in the stores yet.
 
 ### Talking and news
 - Walkie-talkie: Hold the green button to talk to the whole group. Release, and everyone hears it.
@@ -31,7 +42,7 @@ Languages: English, Indonesian and Arabic.
 - Carried by a phone nearby: No internet on your phone? A Covatom phone near you that has it carries your far messages over Bluetooth.
 
 ### Emergency
-- SOS: Press SOS, then Send SOS. An alarm sounds on every phone in the group, with the sender's distance, direction and remaining battery.
+- SOS: Hold SOS for 3 seconds until the ring fills. An alarm sounds on every phone in the group, with the sender's distance, direction and remaining battery.
 - SOS from the volume button: Press a volume button 5 times within 3 seconds while the app is open. A 5-second countdown lets you cancel.
 - SMS to an emergency contact: If a number is saved, an SMS is prepared along with the SOS. It is sent if there is still signal.
 - Emergency menu: Six large buttons: SOS, My status, Siren and torch, Guides, Map and Medical card.
@@ -52,6 +63,7 @@ Languages: English, Indonesian and Arabic.
 - Roll call / headcount: Everyone answers Safe, Need help or Injured. Those who have not answered are visible.
 - Group info: Status, battery and last location of each member in one list.
 - Senior mode: A screen with large buttons: SOS, I'm safe and Hold to talk.
+- Team modes: Volunteers, Hiking and Field workers: the leader sees each member's status, reports and who has fallen behind. A field worker's phone can send an SOS by itself after a fall.
 - Laptop and iPhone through a browser: Devices without the app join the group through a browser. How.
 - Bridge: A phone in the middle passes messages on to those further away. Free for everyone, still experimental.
 - LoRa gateway and antenna aiming: For posts that have a Meshtastic LoRa device or a long-range Wi‑Fi antenna.
@@ -65,8 +77,8 @@ Languages: English, Indonesian and Arabic.
 
 ## How it works
 
-- Wi‑Fi Direct (50–100 m): The fast path for voice, photos, video and chat within a group.
-- Bluetooth (Phone to phone): Works with no Wi‑Fi. SOS and short messages are passed from phone to phone.
+- Wi‑Fi Aware and Wi‑Fi Direct (50–100 m): The fast path for voice, photos, video and chat. Wi‑Fi Aware connects with no pop-up and keeps your Wi‑Fi network on; Wi‑Fi Direct takes over on phones without it.
+- Bluetooth (Hop by hop): Chat and SOS are passed from phone to phone, so a spread-out group reaches hundreds of metres.
 - Bridge phone (+1 phone): A phone in the middle links two groups that cannot reach each other.
 - Post Wi‑Fi (1–3 km): A building's Wi‑Fi or a long-range antenna unites a whole shelter area.
 - LoRa (km+): Low-power radio devices carry SOS and short messages between groups.
@@ -85,8 +97,70 @@ Languages: English, Indonesian and Arabic.
 - [Google Play](https://play.google.com/store/apps/details?id=com.saling_jaga.app)
 - [App Store](https://apps.apple.com/us/app/covatom-offline-communication/id6838976163)
 
+## Guides
+
+- [Install and first open](https://covatom.com/guides/#install): Your name, a mode, and one button for permissions.
+- [Pick a mode](https://covatom.com/guides/#pick-a-mode): Simple chat, or one of six others.
+- [App tour and Cova](https://covatom.com/guides/#app-tour-and-cova): A short tour and a practice contact.
+- [Create or join a group](https://covatom.com/guides/#create-or-join-a-group): Pencil, New group, invite the phones nearby.
+- [Connect phones over Wi‑Fi](https://covatom.com/guides/#connect-over-wifi): Wi‑Fi Aware: one tap, no pop-up.
+- [Invite with a QR code](https://covatom.com/guides/#invite-with-a-qr-code): Bring a friend in by scanning.
+- [Group chat and private messages](https://covatom.com/guides/#group-chat-and-private-messages): To everyone, or just the two of you.
+- [Walkie-talkie](https://covatom.com/guides/#walkie-talkie): Hold the blue button to talk.
+- [Call mode](https://covatom.com/guides/#call-mode): Talk hands-free, the mic stays on.
+- [Voice messages](https://covatom.com/guides/#voice-messages): Record up to a minute.
+- [Photos, videos and files](https://covatom.com/guides/#photos-videos-and-files): Share what you see.
+- [Announcements](https://covatom.com/guides/#announcements): Important news pinned above the chat.
+- [Send an SOS](https://covatom.com/guides/#send-sos): Hold for 3 seconds. The whole group is alerted.
+- [My status](https://covatom.com/guides/#my-status): Safe, need help or injured.
+- [Emergency SMS contacts](https://covatom.com/guides/#emergency-contacts): A text with your location, if there is signal.
+- [Medical card](https://covatom.com/guides/#medical-card): Blood type, allergies, medication.
+- [Siren and SOS light](https://covatom.com/guides/#siren-and-light): Be heard and seen.
+- [Compass](https://covatom.com/guides/#compass): Direction and distance to everyone.
+- [Meeting point](https://covatom.com/guides/#meeting-point): Mark where to gather.
+- [Offline maps](https://covatom.com/guides/#offline-maps): Download the area while you have internet.
+- [Find family](https://covatom.com/guides/#find-family): Spread a missing person's details.
+- [Roll call](https://covatom.com/guides/#roll-call): Who is safe, who has not answered.
+- [People nearby](https://covatom.com/guides/#people-nearby): Talk to phones around you over Bluetooth.
+- [Find someone](https://covatom.com/guides/#find-someone): Warmer as you get closer.
+- [Simple mode for seniors](https://covatom.com/guides/#simple-mode): Three big buttons.
+- [Bridge](https://covatom.com/guides/#bridge): A phone in the middle passes messages on.
+- [Laptop and iPhone in a browser](https://covatom.com/guides/#laptop-and-iphone-in-a-browser): Join without the app.
+- [Long range](https://covatom.com/guides/#long-range): Internet relay, post Wi-Fi and LoRa.
+- [Disaster and first-aid guides](https://covatom.com/guides/#disaster-and-first-aid-guides): Readable with no internet.
+- [Battery saver](https://covatom.com/guides/#battery-saver): Last longer on one charge.
+- [Contacts backup](https://covatom.com/guides/#contacts-backup): Keep contacts safe for a new phone.
+- [Get ready checklist](https://covatom.com/guides/#get-ready): What to prepare today.
+
+## FAQ
+
+- Really no internet or credit? Really, for the people near you. The phone can even have no SIM card. Only Wi‑Fi, Bluetooth and Location need to be on. Internet is only used to install the app, to download the map around you if you like, and to reach far contacts over Nostr.
+- Can I reach family in another city? Yes, when your phone has internet, or a Covatom phone near you does. Add them as a far contact by @username or QR code, then chat, send voice notes and photos, talk walkie-talkie style or send an SOS. It travels through Nostr, an open network of relays run by many people, so there is no Covatom server in between.
+- What is Nostr, and can relays read my messages? Nostr is an open protocol: many independent relays pass along signed messages. Covatom uses it only as a carrier. Every message is sealed for its recipient before it leaves the phone, so a relay sees neither names nor text. Relays also never learn your phone number, because there is none to give.
+- Do other people need to install it too? Yes, every phone you want to connect needs Covatom. So install it now and bring in your family, neighbours or group. iPhones can install Covatom from the App Store. Laptops can join through a browser, opened from an Android phone running Covatom.
+- How far does it reach? About 50–100 m from phone to phone in the open, shorter indoors. Other phones with the app pass chat and SOS along, so a spread-out group can reach hundreds of metres, and a phone in the middle can also act as a bridge. See how to extend the range.
+- Are my messages safe? There is no server of ours and no account. Nearby, messages move directly between phones, encrypted. Over the internet they pass through Nostr relays sealed end to end. See security and permissions.
+- Is it free? Free for the public, with no ads. For SAR teams, command posts or institutions that need training and customisation, book a demo.
+- Does it replace emergency calls? No. Covatom connects the people around you when the network is down. If you still have signal, call your local emergency number.
+- Which mode should I pick? If you are not sure, Simple chat: chat, groups, contacts and an SOS button. Pick Umrah and Hajj, Volunteers, Hiking or Field workers for a team, Older people for big text, or All features for the compass, map and walkie-talkie. Change it any time in Profile.
+- I feel lost in the app. Is there a tour? Yes. On Android a short tour runs the first time you open the app, and you can play it again from Profile → App tour. Cova, the practice contact in your chat list, lets you try a message and a practice SOS without bothering anyone. See the guide.
+- How do I move to a new phone? Open Profile → Contacts backup, make a password-locked backup file and keep it somewhere safe, such as Google Drive. On the new phone, install Covatom and restore from that file. Chat history does not move, only contacts, groups and who you blocked. See the guide.
+- What is Wi‑Fi Aware? A Wi‑Fi feature on many Android 10 and newer phones that lets phones find and connect to each other directly, with no “DIRECT-” pop-up and without dropping your Wi‑Fi network. Covatom uses it first and falls back to Wi‑Fi Direct and Bluetooth by itself. The iPhone app does not use it yet.
+- Does it work on a smartwatch? An early app for the Xiaomi Watch S4 is being tested: SOS, messages and Find my phone from the wrist. It is not in the stores yet. Bluetooth earbuds and tags can already start an SOS on Android.
+- How do I install it? On Android from Google Play (or an APK file), on iPhone from the App Store. The full steps are on the install page.
+- Does it work on iPhone? Yes. Get Covatom on the App Store; it shares a group with Android phones. An iPhone without the app can also join a group through Safari.
+- Does it work on a laptop? Yes, through a browser. The laptop connects to an Android phone running Covatom. See how.
+- My phone cannot find my friend's phone. Why? Make sure Wi‑Fi, Bluetooth and Location are on for both phones, the Location / Nearby devices permission is granted, and you are within 50–100 m. Some phones need the screen to stay on while searching. If it still fails, try the other way round and let your friend's phone search.
+- Does it drain the battery? There is a Battery saver mode: location updates less often and the screen dims, while chat and SOS keep working.
+- What is Team Edition? A set of features for posts and teams: file sharing, the LoRa gateway and antenna aiming. It is switched on in Profile → Advanced, and is free during the trial period.
+- When can I buy the devices? There is no date yet. Covatom Ion has a design and sample firmware, and the other devices are still concepts. If your organisation would like to pilot a prototype, get in touch.
+- Can hajj and umrah groups use it? The app works anywhere because it does not depend on the local network. A dedicated group package for travel operators is in preparation.
+- Is it open source? No. Covatom is proprietary software, not open source. How it works, its security and its permissions are explained openly on this site.
+
 ## Blog
 
+- [Wi-Fi Aware, Wi-Fi Direct and Bluetooth: how phones talk to each other with no signal](https://covatom.com/blog/wifi-aware-vs-wifi-direct-vs-bluetooth/): Three radios already in your phone can link it to the phones around you. What each one is good at, why Covatom now tries Wi-Fi Aware first, and how messages reach hundreds of metres.
+- [Getting started with Covatom: simple chat, a short tour, and a practice contact](https://covatom.com/blog/getting-started-with-covatom-simple-chat/): A new phone now opens Covatom in Simple chat, with a five-step tour and Cova, a practice contact. Here is how to set it up in a few minutes and what each mode is for.
 - [How to find missing family after a disaster or in a crowd, without waiting for signal](https://covatom.com/blog/find-missing-family-after-a-disaster/): Find family in Covatom makes a missing-person card that travels phone to phone, across groups and bridges, and over the internet to family far away, until someone marks the person found.
 - [Turn a cheap Bluetooth tag into a panic button that works with the screen off](https://covatom.com/blog/bluetooth-tag-panic-button-with-screen-off/): The little key-finder tag on your keyring can be an emergency button. Press twice to send your location, three times for SOS, even with the phone locked in a pocket.
 - [Umrah mode in Covatom: keeping a pilgrim group together without signal](https://covatom.com/blog/umrah-mode-for-group-leaders-and-pilgrims/): One app, two screens. The group leader sees every pilgrim and talks to all of them at once; pilgrims get three big buttons. It all runs phone to phone, with no roaming.
