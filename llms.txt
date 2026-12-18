@@ -193,6 +193,7 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Blog
 
+- [Simple mode: set up a phone for an elderly parent in fifteen minutes](https://covatom.com/blog/senior-mode-phone-setup-for-elderly-parents/): Covatom's Simple mode replaces every menu with three big buttons, SOS, I'm safe and Talk. Here is how to set it up for a parent, step by step.
 - [Wi-Fi Aware, Wi-Fi Direct and Bluetooth: how phones talk to each other with no signal](https://covatom.com/blog/wifi-aware-vs-wifi-direct-vs-bluetooth/): Three radios already in your phone can link it to the phones around you. What each one is good at, why Covatom now tries Wi-Fi Aware first, and how messages reach hundreds of metres.
 - [Getting started with Covatom: simple chat, a short tour, and a practice contact](https://covatom.com/blog/getting-started-with-covatom-simple-chat/): A new phone now opens Covatom in Simple chat, with a five-step tour and Cova, a practice contact. Here is how to set it up in a few minutes and what each mode is for.
 - [How to find missing family after a disaster or in a crowd, without waiting for signal](https://covatom.com/blog/find-missing-family-after-a-disaster/): Find family in Covatom makes a missing-person card that travels phone to phone, across groups and bridges, and over the internet to family far away, until someone marks the person found.
