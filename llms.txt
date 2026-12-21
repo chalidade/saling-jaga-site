@@ -132,6 +132,12 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Guides
 
+- [SOS in a disaster](https://covatom.com/guides/#sos-in-a-disaster): Earthquake or flood: ask for help with no signal.
+- [Power cut and no signal](https://covatom.com/guides/#power-cut-and-no-signal): Battery saver, walkie-talkie and one phone as the bridge.
+- [Toddlers and young children](https://covatom.com/guides/#toddlers-and-young-children): A tag in their bag rings when they drift away.
+- [Students and school trips](https://covatom.com/guides/#students-and-school-trips): Class group, roll call and a meeting point.
+- [Hikers](https://covatom.com/guides/#hikers): Map, compass and SOS on the mountain.
+- [Older people](https://covatom.com/guides/#older-people): Three big buttons, nothing to learn.
 - [Install and first open](https://covatom.com/guides/#install): Your name, a mode, and one button for permissions.
 - [Pick a mode](https://covatom.com/guides/#pick-a-mode): Simple chat, or one of six others.
 - [App tour and Cova](https://covatom.com/guides/#app-tour-and-cova): A short tour and a practice contact.
