@@ -199,6 +199,7 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Blog
 
+- [Flood safety: how to stay in touch when the water rises](https://covatom.com/blog/flood-safety-staying-in-touch/): When a flood cuts power and jams the network, families scatter to rooftops, mosques and schools. How to plan, and how to keep talking with the people around you.
 - [Group headcount without signal: know who is safe in under a minute](https://covatom.com/blog/group-headcount-without-signal/): After an earthquake, on a school trip or at the end of a hike, Covatom's Roll call asks everyone how they are at once and shows who has not answered, with no internet.
 - [An emergency medical card on your phone: what rescuers need to know, sent with your SOS](https://covatom.com/blog/emergency-medical-card-on-your-phone/): When someone collapses, nobody can ask them about allergies or medicines. Covatom's medical card goes to your group with an SOS, without internet, and stays off the lock screen.
 - [Simple mode: set up a phone for an elderly parent in fifteen minutes](https://covatom.com/blog/senior-mode-phone-setup-for-elderly-parents/): Covatom's Simple mode replaces every menu with three big buttons, SOS, I'm safe and Talk. Here is how to set it up for a parent, step by step.
