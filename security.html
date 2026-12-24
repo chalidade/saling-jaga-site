@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- security: tools/site/security.py -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://salingjaga.goatcounter.com https://cloudflareinsights.com; font-src 'self'; media-src 'self'; connect-src 'self' https://salingjaga.goatcounter.com https://cloudflareinsights.com https://script.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- /security -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keamanan · Covatom</title>
+<meta name="description" content="Cara Covatom melindungi pesan, lokasi, dan kunci di HP Anda, serta cara melaporkan celah keamanan.">
+<link rel="canonical" href="https://covatom.com/security.html">
+<meta property="og:title" content="Keamanan · Covatom">
+<meta property="og:description" content="Cara Covatom melindungi data Anda dan cara melaporkan celah keamanan.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Covatom">
+<meta property="og:url" content="https://covatom.com/security.html">
+<meta property="og:image" content="https://covatom.com/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Covatom: tetap bisa saling kabar saat sinyal hilang">
+<meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Keamanan · Covatom">
+<meta name="twitter:description" content="Cara Covatom melindungi data Anda dan cara melaporkan celah keamanan.">
+<meta name="twitter:image" content="https://covatom.com/og.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+  :root { --bg: #fff; --paper: #f5f6f7; --ink: #101828; --muted: #555962; --line: #e3e5ea; --brand: #13388a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--brand); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 64px; }
+  @media (max-width: 480px) { .wrap { padding: 0 16px 48px; } }
+  .nav { display: flex; align-items: center; gap: 10px; height: 72px; font-weight: 800; font-size: 18px; }
+  .nav a { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .nav img { width: 34px; }
+  h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; letter-spacing: -.8px; margin: 24px 0 8px; }
+  h2 { font-size: 21px; margin: 40px 0 8px; letter-spacing: -.2px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+  .summary { background: var(--paper); border-left: 3px solid var(--brand); padding: 16px 20px; border-radius: 4px; }
+  .summary p { margin: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 8px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--line); }
+  th { font-weight: 700; }
+  td:first-child { font-weight: 600; white-space: nowrap; padding-right: 16px; }
+  @media (max-width: 560px) { td:first-child { white-space: normal; } th, td { overflow-wrap: anywhere; } }
+  .en { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+  .en h2 { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="./"><img src="brand/mark.png" alt="">Covatom</a></nav>
+  <h1>Keamanan</h1>
+  <p class="meta">Diperbarui 23 Desember 2026 · Aplikasi Covatom untuk Android dan iPhone, aplikasi kantor travel, dan website covatom.com</p>
+  <div class="summary">
+    <p><b>Ringkasnya:</b> Covatom tidak punya server yang menyimpan pesan atau lokasi Anda. Data berpindah langsung dari HP ke HP, dan pesan pribadi dikunci ujung ke ujung. Kalau Anda menemukan celah keamanan, kirim email ke <a href="mailto:chalidade@gmail.com?subject=Covatom%20-%20Laporan%20keamanan">chalidade@gmail.com</a>. Kami membalas dalam 3 hari kerja.</p>
+  </div>
+
+  <h2>Melaporkan celah keamanan</h2>
+  <p>Kirim email ke <a href="mailto:chalidade@gmail.com?subject=Covatom%20-%20Laporan%20keamanan">chalidade@gmail.com</a> dengan judul “Laporan keamanan”. Sertakan versi aplikasi, jenis HP, langkah untuk mengulang masalahnya, dan dampak yang Anda lihat. Bahasa Indonesia atau Inggris sama-sama boleh.</p>
+  <ul>
+    <li>Kami membalas dalam 3 hari kerja dan memberi kabar perkembangan sampai masalahnya selesai.</li>
+    <li>Mohon beri kami waktu 90 hari untuk memperbaiki sebelum membagikan detailnya ke publik.</li>
+    <li>Kami tidak akan menempuh jalur hukum terhadap penelitian yang dilakukan dengan itikad baik: hanya memakai HP dan akun Anda sendiri, tidak membaca data orang lain, tidak mengganggu layanan, dan berhenti begitu celahnya terbukti.</li>
+    <li>Jika Anda mau, nama Anda kami cantumkan sebagai penemu di catatan rilis.</li>
+  </ul>
+  <p>Yang termasuk: aplikasi Android dan iPhone, aplikasi kantor travel (halaman /kantor), app jam Covatom, dan website covatom.com. Yang tidak termasuk: relay Nostr publik, layanan Google Find Hub, dan tag Bluetooth buatan pihak lain. Daftar kontak mesin juga ada di <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
+
+  <h2>Cara Covatom melindungi data</h2>
+  <table>
+    <tr><th>Bagian</th><th>Perlindungannya</th></tr>
+    <tr><td>Tanpa server pusat</td><td>Pesan, foto, suara, status, dan lokasi dikirim langsung dari HP ke HP lewat Bluetooth, Wi‑Fi, atau jaringan lokal. Tidak ada basis data pusat yang bisa dibobol. Satu-satunya data yang kami simpan adalah username opsional (lihat <a href="privacy.html">Kebijakan Privasi</a>).</td></tr>
+    <tr><td>Pesan pribadi</td><td>Dikunci ujung ke ujung dengan ECDH P‑256 dan AES‑256‑GCM. Relay internet dan HP yang meneruskan pesan tidak bisa membacanya. Di Android, pesan pribadi lewat Bluetooth juga memakai kunci sementara yang berganti tiap 12 jam (forward secrecy), sehingga kunci yang bocor kelak tidak membuka pesan lama.</td></tr>
+    <tr><td>Peringatan kunci berubah</td><td>Aplikasi memperingatkan Anda sebelum mengirim pesan pribadi bila kunci penerima berubah, dan sidik jari kunci bisa dicocokkan langsung lewat QR.</td></tr>
+    <tr><td>Sambungan grup</td><td>Grup Wi‑Fi Direct memakai WPA2, dan setiap sambungan di dalamnya dienkripsi lagi dengan AES‑256‑GCM memakai kunci baru tiap kali tersambung. HP baru harus disetujui pembuat grup.</td></tr>
+    <tr><td>Kunci di HP</td><td>Kunci identitas disimpan di Android Keystore (perangkat keras HP bila tersedia). Kunci tag Google Find Hub di HP juga disegel dengan Keystore, jadi salinan berkas aplikasi tidak bisa dipakai di HP lain. Cadangan otomatis ke cloud dimatikan.</td></tr>
+    <tr><td>QR kunci tag</td><td>QR yang membawa kunci tag Find Hub dikunci kode acak 10 huruf dan angka (PBKDF2 dan AES‑256‑GCM). QR yang tercecer tidak bisa dipakai tanpa kode itu.</td></tr>
+    <tr><td>Aplikasi kantor travel</td><td>Riwayat, grup, dan daftar jamaah disimpan terenkripsi AES‑256‑GCM di laptop kantor. Halaman kantor hanya bisa dibuka dari laptop itu sendiri.</td></tr>
+    <tr><td>Data dari HP lain</td><td>Semua data yang datang dari HP lain diperiksa ukuran dan bentuknya sebelum dipakai, dibatasi kecepatannya, dan diuji otomatis dengan puluhan ribu paket acak setiap kali kode berubah (fuzz test).</td></tr>
+    <tr><td>Kode dan rilis</td><td>Aplikasi hampir tanpa pustaka pihak ketiga, jadi permukaan serangannya kecil. Setiap perubahan lewat pull request yang wajib disetujui. Semua akun pengembang memakai verifikasi dua langkah. APK ditandatangani, dan kunci tanda tangan dihapus dari mesin build setelah setiap rilis. Audit keamanan internal terakhir: Desember 2026.</td></tr>
+  </table>
+
+  <h2>Batasan yang perlu Anda tahu</h2>
+  <ul>
+    <li>Siapa pun yang Anda setujui masuk grup akan menerima apa yang Anda kirim ke grup dan bisa menyimpannya.</li>
+    <li>Pesan Bluetooth ke orang di sekitar yang tidak satu grup tidak dienkripsi, agar bisa sampai ke siapa saja yang butuh bantuan. Jangan kirim hal pribadi lewat jalur itu.</li>
+    <li>Tag Bluetooth murah (iTag) tidak punya pengaman, jadi orang lain di dekatnya bisa membunyikannya.</li>
+    <li>Kanal bawaan radio LoRa Meshtastic memakai kunci yang diketahui umum.</li>
+  </ul>
+
+  <div class="en" lang="en">
+    <h2>Security (English)</h2>
+    <p><b>Report a vulnerability</b> to <a href="mailto:chalidade@gmail.com?subject=Covatom%20-%20Security%20report">chalidade@gmail.com</a> with the app version, phone model, steps to reproduce and the impact. We reply within 3 working days and ask for 90 days to fix before public disclosure. We will not pursue good-faith research that uses only your own devices and accounts, does not access other people's data or disrupt service, and stops once the issue is shown. With your consent we credit you in the release notes. In scope: the Android and iPhone apps, the travel office app (/kantor), the Covatom watch app and covatom.com. Out of scope: public Nostr relays, Google Find Hub and third-party Bluetooth tags. Machine-readable contact: <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
+    <p><b>How data is protected.</b> There is no central server holding messages or locations; data moves phone to phone over Bluetooth, Wi‑Fi and local networks. Private messages are end-to-end encrypted (ECDH P‑256, AES‑256‑GCM); on Android, Bluetooth private messages add forward secrecy with prekeys rotated every 12 hours. Wi‑Fi Direct groups use WPA2 plus per-connection AES‑256‑GCM, and new phones need the group owner's approval. Identity keys live in Android Keystore, and Find Hub tag keys on the phone are sealed by it; cloud backup is off. Tag-key QR codes are locked by a random 10-character code (PBKDF2, AES‑256‑GCM). The travel office app encrypts its history, groups and pilgrim roster at rest and serves its page to the same laptop only. Input from other phones is size-checked, rate-limited and fuzz-tested on every change. The app has almost no third-party libraries, every change needs an approved pull request, developer accounts use two-factor authentication, and the release signing key is wiped from the build machine after each release.</p>
+    <p><b>Limits.</b> Group members can keep what you send to the group. Bluetooth messages to nearby strangers are not encrypted, by design, so help can reach anyone. Cheap iTags have no protection and can be rung by anyone nearby. The default Meshtastic LoRa channel uses a publicly known key.</p>
+  </div>
+</div>
+</body>
+</html>
