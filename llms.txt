@@ -199,6 +199,7 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Blog
 
+- [How to send an SOS without cell service](https://covatom.com/blog/how-to-send-sos-without-cell-service/): No bars, no data, someone needs help. The real options, from emergency calls and satellite SOS to phone-to-phone alerts, a whistle and a torch, and what each can and cannot do.
 - [Offline maps: how to download maps for no-signal areas on Android and iPhone](https://covatom.com/blog/download-offline-maps-android-iphone/): Step by step: save maps in Google Maps and Apple Maps before you lose signal, what still works offline, and how to see where your group is on a map with no internet.
 - [What to put in an emergency go-bag (and why your phone needs one too)](https://covatom.com/blog/emergency-go-bag-checklist/): A go-bag you can grab in one minute: water, food, light, first aid and papers, plus the small kit that keeps your phone charged, dry and useful when the network is down.
 - [Typhoon and hurricane season: a communication checklist](https://covatom.com/blog/typhoon-season-communication-checklist/): A practical checklist for the days before, the hours during and the morning after a big storm, so your family and neighbours can still reach each other when the network fails.
