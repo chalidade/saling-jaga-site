@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>Camping with kids: keeping a family group together outdoors</title>
+    <link>https://covatom.com/blog/camping-with-kids-keep-family-together/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/camping-with-kids-keep-family-together/</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Children wander, dusk comes fast and the campsite has no signal. A practical guide to keeping a family or a school group together outdoors, with or without a phone for every child.</description>
+    <enclosure url="https://covatom.com/blog-img/camping-kids.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>How to send an SOS without cell service</title>
     <link>https://covatom.com/blog/how-to-send-sos-without-cell-service/</link>
     <guid isPermaLink="true">https://covatom.com/blog/how-to-send-sos-without-cell-service/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Sun, 06 Dec 2026 06:00:00 +0700</pubDate>
     <description>Chatting with no internet sounds like a trick, but it is just radios your phone already has. How Wi-Fi Direct, Bluetooth and mesh networks connect phones, and the honest limits.</description>
     <enclosure url="https://covatom.com/blog-img/offline-messaging.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>How to communicate when there is no cell signal after a disaster</title>
-    <link>https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/</link>
-    <guid isPermaLink="true">https://covatom.com/blog/communicate-without-cell-signal-after-a-disaster/</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Towers fail right when everyone needs them. What still works with zero bars, what to do in the first hour, and the ten minutes of setup that make the difference.</description>
-    <enclosure url="https://covatom.com/blog-img/no-signal-disaster.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
