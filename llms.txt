@@ -199,6 +199,7 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Blog
 
+- [Walkie-talkie app without internet: how push-to-talk works when there is no signal](https://covatom.com/blog/walkie-talkie-app-without-internet/): How a phone walkie-talkie can work with no SIM, no data and no tower, how to set one up for a group in five minutes, and the radio habits that make it actually useful.
 - [Communication tips for search and rescue volunteers](https://covatom.com/blog/communication-tips-for-search-and-rescue-volunteers/): Short messages, fixed check-ins, one coordinator and a plan for when the network dies. Practical habits for volunteer teams in the field, and how Covatom's Volunteers mode supports them.
 - [Camping with kids: keeping a family group together outdoors](https://covatom.com/blog/camping-with-kids-keep-family-together/): Children wander, dusk comes fast and the campsite has no signal. A practical guide to keeping a family or a school group together outdoors, with or without a phone for every child.
 - [How to send an SOS without cell service](https://covatom.com/blog/how-to-send-sos-without-cell-service/): No bars, no data, someone needs help. The real options, from emergency calls and satellite SOS to phone-to-phone alerts, a whistle and a torch, and what each can and cannot do.

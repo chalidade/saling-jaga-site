@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>Walkie-talkie app without internet: how push-to-talk works when there is no signal</title>
+    <link>https://covatom.com/blog/walkie-talkie-app-without-internet/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/walkie-talkie-app-without-internet/</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0700</pubDate>
+    <description>How a phone walkie-talkie can work with no SIM, no data and no tower, how to set one up for a group in five minutes, and the radio habits that make it actually useful.</description>
+    <enclosure url="https://covatom.com/blog-img/walkie-howto.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Communication tips for search and rescue volunteers</title>
     <link>https://covatom.com/blog/communication-tips-for-search-and-rescue-volunteers/</link>
     <guid isPermaLink="true">https://covatom.com/blog/communication-tips-for-search-and-rescue-volunteers/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
     <description>LoRa radios send short messages over kilometres on tiny batteries with no towers. What LoRa is, how Meshtastic meshes work, and where it fits next to phones in a disaster.</description>
     <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>How to stay in touch on a hike with no cell service</title>
-    <link>https://covatom.com/blog/hiking-without-cell-service/</link>
-    <guid isPermaLink="true">https://covatom.com/blog/hiking-without-cell-service/</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0700</pubDate>
-    <description>The best trails rarely have coverage. How a hiking group can keep track of each other, share an SOS and regroup at the right spot without a single bar.</description>
-    <enclosure url="https://covatom.com/blog-img/hiking.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>

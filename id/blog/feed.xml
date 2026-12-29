@@ -7,6 +7,14 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>Aplikasi walkie-talkie tanpa internet: cara kerja push-to-talk saat sinyal hilang</title>
+    <link>https://covatom.com/id/blog/aplikasi-walkie-talkie-tanpa-internet/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/aplikasi-walkie-talkie-tanpa-internet/</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Bagaimana walkie-talkie di HP bisa jalan tanpa pulsa, tanpa kuota, dan tanpa BTS, cara menyiapkannya untuk rombongan dalam lima menit, dan kebiasaan bicara ala HT yang bikin pesan sampai.</description>
+    <enclosure url="https://covatom.com/blog-img/walkie-howto.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Tips komunikasi untuk relawan SAR dan tim tanggap bencana</title>
     <link>https://covatom.com/id/blog/tips-komunikasi-relawan-sar/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/tips-komunikasi-relawan-sar/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
     <description>Radio LoRa bisa mengirim pesan pendek sejauh berkilo-kilometer dengan baterai kecil dan tanpa tower. Apa itu LoRa, bagaimana mesh Meshtastic bekerja, dan perannya di samping HP saat bencana.</description>
     <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Cara tetap terhubung saat naik gunung tanpa sinyal</title>
-    <link>https://covatom.com/id/blog/naik-gunung-tanpa-sinyal/</link>
-    <guid isPermaLink="true">https://covatom.com/id/blog/naik-gunung-tanpa-sinyal/</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Jalur pendakian terbaik jarang ada sinyal. Begini cara rombongan pendaki saling memantau, mengirim SOS, dan kumpul di titik yang tepat tanpa satu bar pun.</description>
-    <enclosure url="https://covatom.com/blog-img/hiking.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
