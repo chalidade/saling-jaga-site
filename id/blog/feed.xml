@@ -7,6 +7,14 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>Bluetooth, Wi-Fi Direct, atau LoRa: pilih yang mana saat jaringan mati?</title>
+    <link>https://covatom.com/id/blog/bluetooth-wifi-direct-atau-lora-pilih-mana/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/bluetooth-wifi-direct-atau-lora-pilih-mana/</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Panduan memilih tiga jalur radio untuk komunikasi tanpa sinyal: apa yang bisa dibawa, seberapa jauh, berapa biayanya, dan mana yang cocok untuk keluarga, rombongan pendaki, atau posko.</description>
+    <enclosure url="https://covatom.com/blog-img/radio-choice.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Aplikasi walkie-talkie tanpa internet: cara kerja push-to-talk saat sinyal hilang</title>
     <link>https://covatom.com/id/blog/aplikasi-walkie-talkie-tanpa-internet/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/aplikasi-walkie-talkie-tanpa-internet/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0700</pubDate>
     <description>Kebanyakan rencana darurat keluarga diam-diam mengandalkan HP. Ini rencana sederhana, lengkap dengan daftar periksa, supaya keluarga tetap bisa saling menemukan saat telepon dan internet mati.</description>
     <enclosure url="https://covatom.com/blog-img/family-plan.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>LoRa mesh untuk komunikasi darurat, penjelasan tanpa istilah ribet</title>
-    <link>https://covatom.com/id/blog/lora-mesh-untuk-komunikasi-darurat/</link>
-    <guid isPermaLink="true">https://covatom.com/id/blog/lora-mesh-untuk-komunikasi-darurat/</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Radio LoRa bisa mengirim pesan pendek sejauh berkilo-kilometer dengan baterai kecil dan tanpa tower. Apa itu LoRa, bagaimana mesh Meshtastic bekerja, dan perannya di samping HP saat bencana.</description>
-    <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>

@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>Bluetooth mesh vs Wi-Fi Direct vs LoRa: which one to use when there is no network</title>
+    <link>https://covatom.com/blog/bluetooth-mesh-vs-wifi-direct-vs-lora/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/bluetooth-mesh-vs-wifi-direct-vs-lora/</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0700</pubDate>
+    <description>A decision guide to the three radios behind off-grid messaging: what each carries, how far it reaches, what it costs, and which one fits a family, a hiking group or a command post.</description>
+    <enclosure url="https://covatom.com/blog-img/radio-choice.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Walkie-talkie app without internet: how push-to-talk works when there is no signal</title>
     <link>https://covatom.com/blog/walkie-talkie-app-without-internet/</link>
     <guid isPermaLink="true">https://covatom.com/blog/walkie-talkie-app-without-internet/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0700</pubDate>
     <description>Most family plans quietly assume the phones will work. A simple plan, with a checklist, for finding each other when calls and the internet are both down.</description>
     <enclosure url="https://covatom.com/blog-img/family-plan.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>LoRa mesh for emergency communication, a plain-English guide</title>
-    <link>https://covatom.com/blog/lora-mesh-for-emergency-communication/</link>
-    <guid isPermaLink="true">https://covatom.com/blog/lora-mesh-for-emergency-communication/</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0700</pubDate>
-    <description>LoRa radios send short messages over kilometres on tiny batteries with no towers. What LoRa is, how Meshtastic meshes work, and where it fits next to phones in a disaster.</description>
-    <enclosure url="https://covatom.com/blog-img/lora-mesh.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
