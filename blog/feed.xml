@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>How a command post coordinates when the network is down</title>
+    <link>https://covatom.com/blog/command-post-communication-when-network-is-down/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/command-post-communication-when-network-is-down/</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0700</pubDate>
+    <description>When towers fail after a disaster, the post becomes the place everyone comes to. A practical setup for announcements, check-ins, missing people and teams in the field, with paper and phones together.</description>
+    <enclosure url="https://covatom.com/blog-img/command-post.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Bluetooth mesh vs Wi-Fi Direct vs LoRa: which one to use when there is no network</title>
     <link>https://covatom.com/blog/bluetooth-mesh-vs-wifi-direct-vs-lora/</link>
     <guid isPermaLink="true">https://covatom.com/blog/bluetooth-mesh-vs-wifi-direct-vs-lora/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
     <description>A distance alarm, a last-seen history, an arrow that points the way and an SOS from earbuds. How Watch family in Covatom keeps a family together in crowds.</description>
     <enclosure url="https://covatom.com/blog-img/watch-family.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>How to make a family emergency communication plan that works without signal</title>
-    <link>https://covatom.com/blog/family-emergency-communication-plan/</link>
-    <guid isPermaLink="true">https://covatom.com/blog/family-emergency-communication-plan/</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Most family plans quietly assume the phones will work. A simple plan, with a checklist, for finding each other when calls and the internet are both down.</description>
-    <enclosure url="https://covatom.com/blog-img/family-plan.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>

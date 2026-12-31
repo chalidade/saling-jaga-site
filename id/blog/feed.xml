@@ -7,6 +7,14 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>Cara posko bencana berkoordinasi saat jaringan mati</title>
+    <link>https://covatom.com/id/blog/cara-posko-berkoordinasi-saat-jaringan-mati/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/cara-posko-berkoordinasi-saat-jaringan-mati/</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0700</pubDate>
+    <description>Saat BTS tumbang setelah bencana, posko jadi tempat semua orang datang. Cara menata pengumuman, laporan per RT, pencarian orang hilang, dan tim lapangan, dengan kertas dan HP bersama-sama.</description>
+    <enclosure url="https://covatom.com/blog-img/command-post.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Bluetooth, Wi-Fi Direct, atau LoRa: pilih yang mana saat jaringan mati?</title>
     <link>https://covatom.com/id/blog/bluetooth-wifi-direct-atau-lora-pilih-mana/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/bluetooth-wifi-direct-atau-lora-pilih-mana/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
     <description>Covatom dikenal jalan tanpa sinyal. Sekarang juga bisa kirim kabar ke keluarga yang jauh lewat internet, memakai Nostr, tanpa nomor HP, tanpa akun, tanpa server kami.</description>
     <enclosure url="https://covatom.com/blog-img/far-nostr.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Cara membuat rencana komunikasi darurat keluarga yang tetap jalan tanpa sinyal</title>
-    <link>https://covatom.com/id/blog/rencana-komunikasi-darurat-keluarga/</link>
-    <guid isPermaLink="true">https://covatom.com/id/blog/rencana-komunikasi-darurat-keluarga/</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Kebanyakan rencana darurat keluarga diam-diam mengandalkan HP. Ini rencana sederhana, lengkap dengan daftar periksa, supaya keluarga tetap bisa saling menemukan saat telepon dan internet mati.</description>
-    <enclosure url="https://covatom.com/blog-img/family-plan.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
