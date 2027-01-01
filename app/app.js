@@ -274,7 +274,8 @@ function welcome() {
     go("fresh");
   };
   start.onclick = begin;
-  name.onkeydown = e => e.key === "Enter" && begin();
+  // Braces: a handler property that returns false cancels the key, so nothing could be typed.
+  name.onkeydown = e => { if (e.key === "Enter") begin(); };
   const point = text => h("div", null, icon("check", 18), h("span", null, text));
   app.append(h("div", { class: "hero" },
     h("img", { src: "icon-192.png", alt: "" }),
@@ -346,7 +347,7 @@ function fresh() {
         h("span", null, t(`Hanya ${found.name} yang bisa membaca pesanmu. Cocokkan kode keamanan saat bertemu.`,
           `Only ${found.name} can read your messages. Match safety codes when you meet.`))));
   };
-  who.onkeydown = e => e.key === "Enter" && search();
+  who.onkeydown = e => { if (e.key === "Enter") search(); };
   const pill = h("div", { class: "search" + (state.username ? "" : " dim") }, h("span", { class: "at" }, "@"), who,
     h("button", { class: "go", "aria-label": t("Cari", "Find"), onclick: search }, (() => { const i = icon("search"); i.style.color = "#fff"; return i; })()));
 
