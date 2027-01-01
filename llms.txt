@@ -199,6 +199,7 @@ Described from each app's own public pages and store listings as of December 202
 
 ## Blog
 
+- [Ski and snowboard trips: how to find your group on the mountain](https://covatom.com/blog/ski-trip-find-your-group-on-the-mountain/): Groups split up on every ski day, and phone signal on the slopes comes and goes. A plan for meeting points, cold batteries, phone-to-phone chat and what to do if someone gets hurt.
 - [How a command post coordinates when the network is down](https://covatom.com/blog/command-post-communication-when-network-is-down/): When towers fail after a disaster, the post becomes the place everyone comes to. A practical setup for announcements, check-ins, missing people and teams in the field, with paper and phones together.
 - [Bluetooth mesh vs Wi-Fi Direct vs LoRa: which one to use when there is no network](https://covatom.com/blog/bluetooth-mesh-vs-wifi-direct-vs-lora/): A decision guide to the three radios behind off-grid messaging: what each carries, how far it reaches, what it costs, and which one fits a family, a hiking group or a command post.
 - [Walkie-talkie app without internet: how push-to-talk works when there is no signal](https://covatom.com/blog/walkie-talkie-app-without-internet/): How a phone walkie-talkie can work with no SIM, no data and no tower, how to set one up for a group in five minutes, and the radio habits that make it actually useful.

@@ -7,6 +7,14 @@
   <description>Tetap terhubung saat sinyal hilang.</description>
   <language>id</language>
   <item>
+    <title>Liburan ski ke Jepang atau Korea: cara tidak terpisah dari rombongan di gunung salju</title>
+    <link>https://covatom.com/id/blog/liburan-ski-tetap-bersama-rombongan/</link>
+    <guid isPermaLink="true">https://covatom.com/id/blog/liburan-ski-tetap-bersama-rombongan/</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
+    <description>Rombongan hampir selalu terpencar di hari pertama main ski, sinyal di lereng timbul tenggelam, dan SIM lokal belum tentu ada. Rencana titik kumpul, baterai di udara dingin, chat tanpa sinyal, dan kalau ada yang jatuh.</description>
+    <enclosure url="https://covatom.com/blog-img/ski-group.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Cara posko bencana berkoordinasi saat jaringan mati</title>
     <link>https://covatom.com/id/blog/cara-posko-berkoordinasi-saat-jaringan-mati/</link>
     <guid isPermaLink="true">https://covatom.com/id/blog/cara-posko-berkoordinasi-saat-jaringan-mati/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
     <description>Alarm jarak, riwayat terakhir terlihat, panah penunjuk arah, dan SOS dari TWS. Begini fitur Pantau keluarga di Covatom menjaga keluarga tetap dekat di keramaian.</description>
     <enclosure url="https://covatom.com/blog-img/watch-family.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Bukan cuma offline: cara Covatom menjangkau keluarga di kota lain lewat Nostr</title>
-    <link>https://covatom.com/id/blog/kirim-kabar-ke-keluarga-jauh-lewat-nostr/</link>
-    <guid isPermaLink="true">https://covatom.com/id/blog/kirim-kabar-ke-keluarga-jauh-lewat-nostr/</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Covatom dikenal jalan tanpa sinyal. Sekarang juga bisa kirim kabar ke keluarga yang jauh lewat internet, memakai Nostr, tanpa nomor HP, tanpa akun, tanpa server kami.</description>
-    <enclosure url="https://covatom.com/blog-img/far-nostr.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
