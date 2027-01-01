@@ -7,6 +7,14 @@
   <description>Staying connected when the signal is gone.</description>
   <language>en</language>
   <item>
+    <title>Cruise ships and ferries: how to message your group without paying for Wi-Fi</title>
+    <link>https://covatom.com/blog/messaging-on-cruise-ships-and-ferries/</link>
+    <guid isPermaLink="true">https://covatom.com/blog/messaging-on-cruise-ships-and-ferries/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
+    <description>Out at sea your phone loses signal and ship Wi-Fi costs extra. How to keep your family or travel group in touch on board for free, avoid surprise roaming bills, and find each other on a big ship.</description>
+    <enclosure url="https://covatom.com/blog-img/ferry.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>Ski and snowboard trips: how to find your group on the mountain</title>
     <link>https://covatom.com/blog/ski-trip-find-your-group-on-the-mountain/</link>
     <guid isPermaLink="true">https://covatom.com/blog/ski-trip-find-your-group-on-the-mountain/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
     <description>Full bars and nothing sends. Why networks jam at festivals, stadiums and pilgrimages, and how to keep your group together without depending on signal.</description>
     <enclosure url="https://covatom.com/blog-img/crowds.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Not just offline: how Covatom reaches family in another city over Nostr</title>
-    <link>https://covatom.com/blog/message-family-far-away-over-nostr/</link>
-    <guid isPermaLink="true">https://covatom.com/blog/message-family-far-away-over-nostr/</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0700</pubDate>
-    <description>Covatom is known for working with no signal. It also reaches people far away over the internet, through Nostr, with no phone number, no account and no server of ours.</description>
-    <enclosure url="https://covatom.com/blog-img/far-nostr.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
